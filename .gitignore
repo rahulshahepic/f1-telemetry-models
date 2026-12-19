@@ -1,0 +1,7 @@
+cache/
+.venv/
+__pycache__/
+*.pyc
+# raw telemetry dumps - re-pull from OpenF1, do not commit
+raw/
+data/raw/

@@ -1,0 +1,22 @@
+{
+  "session": "2025 Monza Race (OpenF1 9912)",
+  "clean_laps": 952,
+  "results_no_sectors": [
+    {
+      "model": "Baseline (train median)",
+      "mae_s": 1.643,
+      "rmse_s": 1.78
+    },
+    {
+      "model": "RandomForest",
+      "mae_s": 1.008,
+      "rmse_s": 1.247
+    },
+    {
+      "model": "HistGradientBoosting",
+      "mae_s": 0.706,
+      "rmse_s": 1.034
+    }
+  ],
+  "note": "Features exclude sector times on purpose - sectors sum to the lap, that would be leakage."
+}

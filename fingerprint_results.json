@@ -1,0 +1,12 @@
+{
+  "session": "Abu Dhabi 2026 Qualifying (OpenF1 session 11432)",
+  "drivers_with_laps": 22,
+  "laps_used": 96,
+  "telemetry_samples_total": 397848,
+  "median_sample_interval_s": 0.24,
+  "samples_per_lap_median": 316,
+  "driver_id_accuracy_all_features": 0.712,
+  "driver_id_accuracy_inputs_only": 0.606,
+  "chance": 0.048,
+  "classes": 21
+}

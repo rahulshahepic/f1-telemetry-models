@@ -1,0 +1,82 @@
+{
+  "Alpine": {
+    "pair": [
+      "GAS",
+      "COL"
+    ],
+    "laps": 8,
+    "inputs_only_accuracy": 0.778
+  },
+  "Aston Martin": {
+    "pair": [
+      "ALO",
+      "STR"
+    ],
+    "laps": 6,
+    "inputs_only_accuracy": 0.5
+  },
+  "Audi": {
+    "pair": [
+      "BOR",
+      "HUL"
+    ],
+    "laps": 8,
+    "inputs_only_accuracy": 0.833
+  },
+  "Cadillac": {
+    "pair": [
+      "PER",
+      "BOT"
+    ],
+    "laps": 6,
+    "inputs_only_accuracy": 0.833
+  },
+  "Ferrari": {
+    "pair": [
+      "LEC",
+      "HAM"
+    ],
+    "laps": 11,
+    "inputs_only_accuracy": 1.0
+  },
+  "McLaren": {
+    "pair": [
+      "NOR",
+      "PIA"
+    ],
+    "laps": 11,
+    "inputs_only_accuracy": 0.75
+  },
+  "Mercedes": {
+    "pair": [
+      "ANT",
+      "RUS"
+    ],
+    "laps": 11,
+    "inputs_only_accuracy": 1.0
+  },
+  "Racing Bulls": {
+    "pair": [
+      "LAW",
+      "LIN"
+    ],
+    "laps": 11,
+    "inputs_only_accuracy": 0.722
+  },
+  "Red Bull Racing": {
+    "pair": [
+      "VER",
+      "HAD"
+    ],
+    "laps": 10,
+    "inputs_only_accuracy": 0.472
+  },
+  "Williams": {
+    "pair": [
+      "ALB",
+      "SAI"
+    ],
+    "laps": 8,
+    "inputs_only_accuracy": 0.667
+  }
+}
