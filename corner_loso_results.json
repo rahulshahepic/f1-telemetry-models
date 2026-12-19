@@ -1,0 +1,60 @@
+{
+  "all": {
+    "within_2025_cv": 0.744,
+    "train2025_test2024": {
+      "accuracy": 0.29,
+      "laps": 69
+    },
+    "train2025_test2026": {
+      "accuracy": 0.138,
+      "laps": 65
+    },
+    "common_drivers": [
+      "ALB",
+      "ALO",
+      "COL",
+      "GAS",
+      "HAM",
+      "HUL",
+      "LEC",
+      "NOR",
+      "OCO",
+      "PIA",
+      "RUS",
+      "SAI",
+      "STR",
+      "TSU",
+      "VER"
+    ],
+    "chance": 0.067
+  },
+  "inputs": {
+    "within_2025_cv": 0.474,
+    "train2025_test2024": {
+      "accuracy": 0.246,
+      "laps": 69
+    },
+    "train2025_test2026": {
+      "accuracy": 0.092,
+      "laps": 65
+    },
+    "common_drivers": [
+      "ALB",
+      "ALO",
+      "COL",
+      "GAS",
+      "HAM",
+      "HUL",
+      "LEC",
+      "NOR",
+      "OCO",
+      "PIA",
+      "RUS",
+      "SAI",
+      "STR",
+      "TSU",
+      "VER"
+    ],
+    "chance": 0.067
+  }
+}
