@@ -1,0 +1,280 @@
+{
+  "data": {
+    "laps_total": 595,
+    "sessions": [
+      {
+        "session_key": 11432,
+        "year": 2026,
+        "circuit": "Yas Marina (Abu Dhabi)",
+        "laps_used": 96,
+        "telemetry_samples_total": 397848,
+        "median_sample_interval_s": 0.24,
+        "status": "pre-existing"
+      },
+      {
+        "session_key": 9908,
+        "year": 2025,
+        "circuit": "Monza",
+        "laps_used": 100,
+        "telemetry_samples_total": 349040,
+        "median_sample_interval_s": 0.24,
+        "status": "pulled"
+      },
+      {
+        "session_key": 9943,
+        "year": 2025,
+        "circuit": "Silverstone",
+        "laps_used": 91,
+        "telemetry_samples_total": 381880,
+        "median_sample_interval_s": 0.24,
+        "status": "pulled"
+      },
+      {
+        "session_key": 9935,
+        "year": 2025,
+        "circuit": "Spa-Francorchamps",
+        "laps_used": 85,
+        "telemetry_samples_total": 339614,
+        "median_sample_interval_s": 0.24,
+        "status": "pulled"
+      },
+      {
+        "session_key": 11249,
+        "year": 2026,
+        "circuit": "Suzuka",
+        "laps_used": 109,
+        "telemetry_samples_total": 366410,
+        "median_sample_interval_s": 0.24,
+        "status": "pulled"
+      },
+      {
+        "session_key": 11384,
+        "year": 2026,
+        "circuit": "Singapore",
+        "laps_used": 114,
+        "telemetry_samples_total": 361137,
+        "median_sample_interval_s": 0.24,
+        "status": "pulled"
+      }
+    ],
+    "telemetry_samples_total": 2195929,
+    "drivers_total": 24,
+    "laps_per_session": {
+      "2025 Monza Qualifying": 100,
+      "2025 Silverstone Qualifying": 91,
+      "2025 Spa-Francorchamps Qualifying": 85,
+      "2026 Singapore Qualifying": 114,
+      "2026 Suzuka Qualifying": 109,
+      "2026 Yas Marina (Abu Dhabi) Qualifying": 96
+    },
+    "laps_per_driver": {
+      "NOR": 39,
+      "PIA": 38,
+      "LEC": 37,
+      "RUS": 35,
+      "HAM": 34,
+      "ANT": 32,
+      "BOR": 32,
+      "VER": 31,
+      "GAS": 31,
+      "HUL": 28,
+      "SAI": 28,
+      "LAW": 26,
+      "ALB": 25,
+      "BEA": 25,
+      "OCO": 23,
+      "ALO": 22,
+      "HAD": 22,
+      "LIN": 20,
+      "COL": 18,
+      "STR": 16,
+      "TSU": 15,
+      "BOT": 8,
+      "PER": 8,
+      "CAM": 2
+    }
+  },
+  "all_driver": {
+    "classes": 23,
+    "laps": 593,
+    "chance": 0.043,
+    "all_features_cv": 0.578,
+    "inputs_only_cv": 0.56,
+    "all_features_loso_by_session": 0.102,
+    "inputs_only_loso_by_session": 0.108
+  },
+  "teammate_only_inputs": {
+    "Alpine": {
+      "pair": [
+        "GAS",
+        "COL"
+      ],
+      "laps_per_driver": {
+        "GAS": 31,
+        "COL": 18
+      },
+      "laps": 49,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.716,
+      "all_features_accuracy": 0.696
+    },
+    "Aston Martin": {
+      "pair": [
+        "ALO",
+        "STR"
+      ],
+      "laps_per_driver": {
+        "ALO": 22,
+        "STR": 16
+      },
+      "laps": 38,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.604,
+      "all_features_accuracy": 0.579
+    },
+    "Audi": {
+      "pair": [
+        "BOR",
+        "HUL"
+      ],
+      "laps_per_driver": {
+        "BOR": 16,
+        "HUL": 16
+      },
+      "laps": 32,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.719,
+      "all_features_accuracy": 0.748
+    },
+    "Cadillac": {
+      "pair": [
+        "PER",
+        "BOT"
+      ],
+      "laps_per_driver": {
+        "PER": 8,
+        "BOT": 8
+      },
+      "laps": 16,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.617,
+      "all_features_accuracy": 0.617
+    },
+    "Ferrari": {
+      "pair": [
+        "LEC",
+        "HAM"
+      ],
+      "laps_per_driver": {
+        "LEC": 37,
+        "HAM": 34
+      },
+      "laps": 71,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.845,
+      "all_features_accuracy": 0.872
+    },
+    "Haas F1 Team": {
+      "pair": [
+        "BEA",
+        "OCO"
+      ],
+      "laps_per_driver": {
+        "BEA": 25,
+        "OCO": 23
+      },
+      "laps": 48,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.9,
+      "all_features_accuracy": 0.838
+    },
+    "Kick Sauber": {
+      "pair": [
+        "BOR",
+        "HUL"
+      ],
+      "laps_per_driver": {
+        "BOR": 16,
+        "HUL": 12
+      },
+      "laps": 28,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.853,
+      "all_features_accuracy": 0.887
+    },
+    "McLaren": {
+      "pair": [
+        "NOR",
+        "PIA"
+      ],
+      "laps_per_driver": {
+        "NOR": 39,
+        "PIA": 38
+      },
+      "laps": 77,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.636,
+      "all_features_accuracy": 0.625
+    },
+    "Mercedes": {
+      "pair": [
+        "RUS",
+        "ANT"
+      ],
+      "laps_per_driver": {
+        "RUS": 35,
+        "ANT": 32
+      },
+      "laps": 67,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.773,
+      "all_features_accuracy": 0.788
+    },
+    "Racing Bulls": {
+      "pair": [
+        "LAW",
+        "LIN"
+      ],
+      "laps_per_driver": {
+        "LAW": 26,
+        "LIN": 20
+      },
+      "laps": 46,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.802,
+      "all_features_accuracy": 0.802
+    },
+    "Red Bull Racing": {
+      "pair": [
+        "VER",
+        "TSU"
+      ],
+      "laps_per_driver": {
+        "VER": 31,
+        "TSU": 15
+      },
+      "laps": 46,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.891,
+      "all_features_accuracy": 0.913
+    },
+    "Williams": {
+      "pair": [
+        "SAI",
+        "ALB"
+      ],
+      "laps_per_driver": {
+        "SAI": 28,
+        "ALB": 25
+      },
+      "laps": 53,
+      "chance": 0.5,
+      "inputs_only_accuracy": 0.7,
+      "all_features_accuracy": 0.702
+    }
+  },
+  "teammate_summary": {
+    "teams_qualifying": 12,
+    "mean_inputs_only_accuracy": 0.755
+  }
+}
