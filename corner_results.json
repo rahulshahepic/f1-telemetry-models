@@ -1,0 +1,67 @@
+{
+  "session": "2025 Monza Qualifying (OpenF1 9908)",
+  "segments": 600,
+  "laps": 100,
+  "drivers": 20,
+  "all_driver_all_features": 0.282,
+  "all_driver_inputs_only": 0.126,
+  "chance": 0.05,
+  "teammates": {
+    "Ferrari": {
+      "pair": [
+        "LEC",
+        "HAM"
+      ],
+      "segments": 72,
+      "inputs_only_accuracy": 0.542
+    },
+    "Haas F1 Team": {
+      "pair": [
+        "OCO",
+        "BEA"
+      ],
+      "segments": 60,
+      "inputs_only_accuracy": 0.759
+    },
+    "Kick Sauber": {
+      "pair": [
+        "BOR",
+        "HUL"
+      ],
+      "segments": 72,
+      "inputs_only_accuracy": 0.472
+    },
+    "McLaren": {
+      "pair": [
+        "NOR",
+        "PIA"
+      ],
+      "segments": 72,
+      "inputs_only_accuracy": 0.681
+    },
+    "Mercedes": {
+      "pair": [
+        "ANT",
+        "RUS"
+      ],
+      "segments": 78,
+      "inputs_only_accuracy": 0.536
+    },
+    "Red Bull Racing": {
+      "pair": [
+        "VER",
+        "TSU"
+      ],
+      "segments": 72,
+      "inputs_only_accuracy": 0.736
+    },
+    "Williams": {
+      "pair": [
+        "ALB",
+        "SAI"
+      ],
+      "segments": 66,
+      "inputs_only_accuracy": 0.685
+    }
+  }
+}
