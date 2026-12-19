@@ -1,0 +1,38 @@
+{
+  "common_drivers": [
+    "ALB",
+    "ALO",
+    "COL",
+    "GAS",
+    "HAM",
+    "HUL",
+    "LEC",
+    "NOR",
+    "OCO",
+    "PIA",
+    "RUS",
+    "SAI",
+    "STR",
+    "TSU",
+    "VER"
+  ],
+  "chance": 0.067,
+  "within_2025": {
+    "segment_acc": 0.125,
+    "lap_acc": 0.062,
+    "test_laps": 16
+  },
+  "train_segments_2025": 468,
+  "test_2024": {
+    "segment_acc": 0.082,
+    "lap_acc": 0.116,
+    "laps": 69,
+    "segments": 414
+  },
+  "test_2026": {
+    "segment_acc": 0.092,
+    "lap_acc": 0.108,
+    "laps": 65,
+    "segments": 393
+  }
+}
