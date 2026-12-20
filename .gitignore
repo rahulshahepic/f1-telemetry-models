@@ -6,3 +6,7 @@ __pycache__/
 raw/
 data/raw/
 build_multi.log
+*.pt
+*_run.log
+harvest_test.log
+trace_run.log

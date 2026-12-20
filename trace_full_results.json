@@ -1,0 +1,74 @@
+{
+  "split": "train sessions 2023-2025 (minus 2025 Monza/Austin held out as valid), test sessions 2026",
+  "common_drivers": [
+    "ALB",
+    "ALO",
+    "ANT",
+    "BEA",
+    "BOR",
+    "COL",
+    "GAS",
+    "HAD",
+    "HAM",
+    "HUL",
+    "LAW",
+    "LEC",
+    "NOR",
+    "OCO",
+    "PIA",
+    "RUS",
+    "SAI",
+    "STR",
+    "TSU",
+    "VER"
+  ],
+  "n_drivers": 20,
+  "chance": 0.05,
+  "counts": {
+    "train_pool_traces": 427700,
+    "train_subsample_traces": 250001,
+    "valid_traces": 16245,
+    "test_traces": 163351,
+    "train_sessions": 155,
+    "test_sessions": 51
+  },
+  "transformer": {
+    "arch": "TraceNet d=64, 2 layers, 4 heads, dropout 0.2, AdamW lr 3e-3 wd 1e-2, batch 256",
+    "epochs": 4,
+    "epoch_seconds": [
+      417,
+      412,
+      420,
+      457
+    ],
+    "traces_per_sec": 586,
+    "valid_heldout_sessions": {
+      "segment_acc": 0.304,
+      "lap_acc": 0.5712,
+      "segments": 16245,
+      "laps": 2141
+    },
+    "test_2026": {
+      "segment_acc": 0.0851,
+      "lap_acc": 0.0999,
+      "segments": 163351,
+      "laps": 21451
+    }
+  },
+  "baseline_flat_rf": {
+    "arch": "RandomForest 200 trees on flattened trace (135 features), 60k train subsample",
+    "valid_heldout_sessions": {
+      "segment_acc": 0.3261,
+      "lap_acc": 0.5521,
+      "segments": 16245,
+      "laps": 2141
+    },
+    "test_2026": {
+      "segment_acc": 0.147,
+      "lap_acc": 0.2132,
+      "segments": 163351,
+      "laps": 21451
+    }
+  },
+  "wall_time_s": 1867
+}
