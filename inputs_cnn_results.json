@@ -1,0 +1,182 @@
+{
+  "method": {
+    "task": "binary teammate ID, same team/sessions, train 2023-2025, test 2026",
+    "channels": [
+      "throttle",
+      "brake"
+    ],
+    "model": "1D CNN 2->32->32->64, mean+max pool, dropout 0.2",
+    "epochs_fixed": 4,
+    "batch": 512,
+    "optimizer": "AdamW lr 1e-3 wd 1e-4",
+    "train_selection": "identical indices/cap/seed to teammate_benchmark.py",
+    "chance": 0.5
+  },
+  "pairs": {
+    "ALB/SAI": {
+      "train_segments": 17423,
+      "test_segments": 15220,
+      "test_laps": 1941,
+      "majority_lap_baseline": 0.5152,
+      "cnn_segment_acc": 0.6133,
+      "cnn_lap_acc": 0.7038,
+      "hgb_inputs_segment_acc": 0.6534,
+      "hgb_inputs_lap_acc": 0.7924,
+      "epoch_losses": [
+        0.7381,
+        0.6718,
+        0.6495,
+        0.635
+      ],
+      "seconds": 13.6
+    },
+    "ALO/STR": {
+      "train_segments": 51132,
+      "test_segments": 10294,
+      "test_laps": 1285,
+      "majority_lap_baseline": 0.565,
+      "cnn_segment_acc": 0.5525,
+      "cnn_lap_acc": 0.5953,
+      "hgb_inputs_segment_acc": 0.5791,
+      "hgb_inputs_lap_acc": 0.5735,
+      "epoch_losses": [
+        0.6863,
+        0.6466,
+        0.6349,
+        0.6273
+      ],
+      "seconds": 30.0
+    },
+    "ANT/RUS": {
+      "train_segments": 17955,
+      "test_segments": 19724,
+      "test_laps": 2629,
+      "majority_lap_baseline": 0.5116,
+      "cnn_segment_acc": 0.5755,
+      "cnn_lap_acc": 0.6436,
+      "hgb_inputs_segment_acc": 0.6566,
+      "hgb_inputs_lap_acc": 0.8342,
+      "epoch_losses": [
+        0.7138,
+        0.6843,
+        0.6664,
+        0.6572
+      ],
+      "seconds": 9.8
+    },
+    "BEA/OCO": {
+      "train_segments": 18792,
+      "test_segments": 13293,
+      "test_laps": 1695,
+      "majority_lap_baseline": 0.5215,
+      "cnn_segment_acc": 0.651,
+      "cnn_lap_acc": 0.7835,
+      "hgb_inputs_segment_acc": 0.6755,
+      "hgb_inputs_lap_acc": 0.8248,
+      "epoch_losses": [
+        0.6241,
+        0.5626,
+        0.5408,
+        0.5262
+      ],
+      "seconds": 9.8
+    },
+    "BOR/HUL": {
+      "train_segments": 15156,
+      "test_segments": 15493,
+      "test_laps": 2040,
+      "majority_lap_baseline": 0.501,
+      "cnn_segment_acc": 0.5608,
+      "cnn_lap_acc": 0.626,
+      "hgb_inputs_segment_acc": 0.5892,
+      "hgb_inputs_lap_acc": 0.6936,
+      "epoch_losses": [
+        0.7086,
+        0.6574,
+        0.6514,
+        0.6423
+      ],
+      "seconds": 8.5
+    },
+    "COL/GAS": {
+      "train_segments": 13562,
+      "test_segments": 18077,
+      "test_laps": 2339,
+      "majority_lap_baseline": 0.5173,
+      "cnn_segment_acc": 0.6039,
+      "cnn_lap_acc": 0.6785,
+      "hgb_inputs_segment_acc": 0.7063,
+      "hgb_inputs_lap_acc": 0.87,
+      "epoch_losses": [
+        0.6538,
+        0.6155,
+        0.5992,
+        0.5916
+      ],
+      "seconds": 7.0
+    },
+    "HAM/LEC": {
+      "train_segments": 19152,
+      "test_segments": 19539,
+      "test_laps": 2616,
+      "majority_lap_baseline": 0.5096,
+      "cnn_segment_acc": 0.5485,
+      "cnn_lap_acc": 0.5141,
+      "hgb_inputs_segment_acc": 0.7044,
+      "hgb_inputs_lap_acc": 0.7248,
+      "epoch_losses": [
+        0.729,
+        0.6328,
+        0.6037,
+        0.5808
+      ],
+      "seconds": 10.5
+    },
+    "LAW/VER": {
+      "train_segments": 1169,
+      "test_segments": 1923,
+      "test_laps": 262,
+      "majority_lap_baseline": 0.5115,
+      "cnn_segment_acc": 0.4909,
+      "cnn_lap_acc": 0.5115,
+      "hgb_inputs_segment_acc": 0.5647,
+      "hgb_inputs_lap_acc": 0.6527,
+      "epoch_losses": [
+        0.8099,
+        0.7282,
+        0.7366,
+        0.6922
+      ],
+      "seconds": 2.0
+    },
+    "NOR/PIA": {
+      "train_segments": 55378,
+      "test_segments": 17952,
+      "test_laps": 2441,
+      "majority_lap_baseline": 0.5055,
+      "cnn_segment_acc": 0.5609,
+      "cnn_lap_acc": 0.6362,
+      "hgb_inputs_segment_acc": 0.6208,
+      "hgb_inputs_lap_acc": 0.7452,
+      "epoch_losses": [
+        0.6945,
+        0.6784,
+        0.6735,
+        0.6684
+      ],
+      "seconds": 25.4
+    }
+  },
+  "means": {
+    "cnn_segment_acc": 0.573,
+    "cnn_lap_acc": 0.6325,
+    "cnn_lap_weighted_acc": 0.6405,
+    "hgb_inputs_segment_acc": 0.6389,
+    "hgb_inputs_lap_acc": 0.7457,
+    "majority_lap_baseline_mean": 0.5176,
+    "pairs_cnn_beats_hgb_lap": 1,
+    "n_pairs": 9,
+    "total_test_laps": 17248
+  },
+  "wall_seconds": 123.7
+}
