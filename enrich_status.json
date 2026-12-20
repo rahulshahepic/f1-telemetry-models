@@ -1,0 +1,1255 @@
+{
+  "7953": {
+    "label": "2023 Sakhir Race (7953)",
+    "geo": "8 corners",
+    "ctx_laps": 1058,
+    "lap_distance_m": 5354.0
+  },
+  "9908": {
+    "label": "2025 Monza Qualifying (9908)",
+    "geo": "6 corners",
+    "ctx_laps": 314,
+    "lap_distance_m": 5754.0
+  },
+  "11384": {
+    "label": "2026 Marina Bay Qualifying (11384)",
+    "geo": "11 corners",
+    "ctx_laps": 362,
+    "lap_distance_m": 4877.0
+  },
+  "9935": {
+    "label": "2025 Spa-Francorchamps Qualifying (9935)",
+    "geo": "6 corners",
+    "ctx_laps": 291,
+    "lap_distance_m": 6953.0
+  },
+  "7768": {
+    "label": "2023 Sakhir Qualifying (7768)",
+    "geo": "8 corners",
+    "ctx_laps": 253,
+    "lap_distance_m": 5350.0
+  },
+  "7775": {
+    "label": "2023 Jeddah Qualifying (7775)",
+    "geo": "6 corners",
+    "ctx_laps": 327,
+    "lap_distance_m": 6112.0
+  },
+  "7779": {
+    "label": "2023 Jeddah Race (7779)",
+    "geo": "7 corners",
+    "ctx_laps": 945,
+    "lap_distance_m": 6089.0
+  },
+  "7783": {
+    "label": "2023 Melbourne Qualifying (7783)",
+    "geo": "6 corners",
+    "ctx_laps": 417,
+    "lap_distance_m": 5216.0
+  },
+  "7787": {
+    "label": "2023 Melbourne Race (7787)",
+    "geo": "6 corners",
+    "ctx_laps": 1004,
+    "lap_distance_m": 5212.0
+  },
+  "9064": {
+    "label": "2023 Baku Qualifying (9064)",
+    "geo": "9 corners",
+    "ctx_laps": 354,
+    "lap_distance_m": 5933.0
+  },
+  "9069": {
+    "label": "2023 Baku Sprint (9069)",
+    "geo": "9 corners",
+    "ctx_laps": 308,
+    "lap_distance_m": 5920.0
+  },
+  "9070": {
+    "label": "2023 Baku Race (9070)",
+    "geo": "9 corners",
+    "ctx_laps": 961,
+    "lap_distance_m": 5930.0
+  },
+  "9074": {
+    "label": "2023 Miami Qualifying (9074)",
+    "geo": "7 corners",
+    "ctx_laps": 306,
+    "lap_distance_m": 5331.0
+  },
+  "9078": {
+    "label": "2023 Miami Race (9078)",
+    "geo": "7 corners",
+    "ctx_laps": 1139,
+    "lap_distance_m": 5308.0
+  },
+  "9090": {
+    "label": "2023 Monaco Qualifying (9090)",
+    "geo": "9 corners",
+    "ctx_laps": 419,
+    "lap_distance_m": 3273.0
+  },
+  "9094": {
+    "label": "2023 Monaco Race (9094)",
+    "geo": "9 corners",
+    "ctx_laps": 1516,
+    "lap_distance_m": 3266.0
+  },
+  "9098": {
+    "label": "2023 Barcelona Qualifying (9098)",
+    "geo": "6 corners",
+    "ctx_laps": 336,
+    "lap_distance_m": 4641.0
+  },
+  "9102": {
+    "label": "2023 Barcelona Race (9102)",
+    "geo": "6 corners",
+    "ctx_laps": 1310,
+    "lap_distance_m": 4620.0
+  },
+  "9106": {
+    "label": "2023 Montr\u00e9al Qualifying (9106)",
+    "geo": "6 corners",
+    "ctx_laps": 420,
+    "lap_distance_m": 4312.0
+  },
+  "9110": {
+    "label": "2023 Montr\u00e9al Race (9110)",
+    "geo": "6 corners",
+    "ctx_laps": 1318,
+    "lap_distance_m": 4316.0
+  },
+  "9112": {
+    "label": "2023 Spielberg Qualifying (9112)",
+    "geo": "5 corners",
+    "ctx_laps": 376,
+    "lap_distance_m": 4278.0
+  },
+  "9117": {
+    "label": "2023 Spielberg Sprint (9117)",
+    "geo": "6 corners",
+    "ctx_laps": 480,
+    "lap_distance_m": 4284.0
+  },
+  "9118": {
+    "label": "2023 Spielberg Race (9118)",
+    "geo": "6 corners",
+    "ctx_laps": 1353,
+    "lap_distance_m": 4294.0
+  },
+  "9122": {
+    "label": "2023 Silverstone Qualifying (9122)",
+    "geo": "7 corners",
+    "ctx_laps": 385,
+    "lap_distance_m": 5807.0
+  },
+  "9126": {
+    "label": "2023 Silverstone Race (9126)",
+    "geo": "7 corners",
+    "ctx_laps": 974,
+    "lap_distance_m": 5804.0
+  },
+  "9129": {
+    "label": "2023 Budapest Qualifying (9129)",
+    "geo": "8 corners",
+    "ctx_laps": 329,
+    "lap_distance_m": 4341.0
+  },
+  "9133": {
+    "label": "2023 Budapest Race (9133)",
+    "geo": "9 corners",
+    "ctx_laps": 1255,
+    "lap_distance_m": 4336.0
+  },
+  "9135": {
+    "label": "2023 Spa-Francorchamps Qualifying (9135)",
+    "geo": "7 corners",
+    "ctx_laps": 340,
+    "lap_distance_m": 6937.0
+  },
+  "9140": {
+    "label": "2023 Spa-Francorchamps Sprint (9140)",
+    "geo": "8 corners",
+    "ctx_laps": 210,
+    "lap_distance_m": 6941.0
+  },
+  "9141": {
+    "label": "2023 Spa-Francorchamps Race (9141)",
+    "geo": "9 corners",
+    "ctx_laps": 816,
+    "lap_distance_m": 6946.0
+  },
+  "9145": {
+    "label": "2023 Zandvoort Qualifying (9145)",
+    "geo": "6 corners",
+    "ctx_laps": 470,
+    "lap_distance_m": 4230.0
+  },
+  "9149": {
+    "label": "2023 Zandvoort Race (9149)",
+    "geo": "7 corners",
+    "ctx_laps": 1343,
+    "lap_distance_m": 4245.0
+  },
+  "9153": {
+    "label": "2023 Monza Qualifying (9153)",
+    "geo": "6 corners",
+    "ctx_laps": 325,
+    "lap_distance_m": 5755.0
+  },
+  "9157": {
+    "label": "2023 Monza Race (9157)",
+    "geo": "6 corners",
+    "ctx_laps": 968,
+    "lap_distance_m": 5749.0
+  },
+  "9161": {
+    "label": "2023 Marina Bay Qualifying (9161)",
+    "geo": "11 corners",
+    "ctx_laps": 295,
+    "lap_distance_m": 4866.0
+  },
+  "9165": {
+    "label": "2023 Marina Bay Race (9165)",
+    "geo": "12 corners",
+    "ctx_laps": 1090,
+    "lap_distance_m": 4875.0
+  },
+  "9169": {
+    "label": "2023 Suzuka Qualifying (9169)",
+    "geo": "6 corners",
+    "ctx_laps": 236,
+    "lap_distance_m": 5767.0
+  },
+  "9173": {
+    "label": "2023 Suzuka Race (9173)",
+    "geo": "7 corners",
+    "ctx_laps": 885,
+    "lap_distance_m": 5759.0
+  },
+  "9177": {
+    "label": "2023 Mexico City Qualifying (9177)",
+    "geo": "8 corners",
+    "ctx_laps": 266,
+    "lap_distance_m": 4238.0
+  },
+  "9181": {
+    "label": "2023 Mexico City Race (9181)",
+    "geo": "8 corners",
+    "ctx_laps": 1285,
+    "lap_distance_m": 4227.0
+  },
+  "9189": {
+    "label": "2023 Las Vegas Race (9189)",
+    "geo": "6 corners",
+    "ctx_laps": 949,
+    "lap_distance_m": 6104.0
+  },
+  "9193": {
+    "label": "2023 Yas Island Qualifying (9193)",
+    "geo": "6 corners",
+    "ctx_laps": 262,
+    "lap_distance_m": 5223.0
+  },
+  "9197": {
+    "label": "2023 Yas Island Race (9197)",
+    "geo": "6 corners",
+    "ctx_laps": 1159,
+    "lap_distance_m": 5208.0
+  },
+  "9204": {
+    "label": "2023 S\u00e3o Paulo Sprint (9204)",
+    "geo": "7 corners",
+    "ctx_laps": 480,
+    "lap_distance_m": 4235.0
+  },
+  "9205": {
+    "label": "2023 S\u00e3o Paulo Race (9205)",
+    "geo": "6 corners",
+    "ctx_laps": 1112,
+    "lap_distance_m": 4233.0
+  },
+  "9207": {
+    "label": "2023 Austin Qualifying (9207)",
+    "geo": "9 corners",
+    "ctx_laps": 292,
+    "lap_distance_m": 5433.0
+  },
+  "9212": {
+    "label": "2023 Austin Sprint (9212)",
+    "geo": "9 corners",
+    "ctx_laps": 379,
+    "lap_distance_m": 5436.0
+  },
+  "9213": {
+    "label": "2023 Austin Race (9213)",
+    "geo": "8 corners",
+    "ctx_laps": 1013,
+    "lap_distance_m": 5435.0
+  },
+  "9215": {
+    "label": "2023 Lusail Qualifying (9215)",
+    "geo": "8 corners",
+    "ctx_laps": 343,
+    "lap_distance_m": 5375.0
+  },
+  "9220": {
+    "label": "2023 Lusail Sprint (9220)",
+    "geo": "9 corners",
+    "ctx_laps": 323,
+    "lap_distance_m": 5354.0
+  },
+  "9221": {
+    "label": "2023 Lusail Race (9221)",
+    "geo": "8 corners",
+    "ctx_laps": 1008,
+    "lap_distance_m": 5371.0
+  },
+  "9304": {
+    "label": "2023 S\u00e3o Paulo Qualifying (9304)",
+    "geo": "5 corners",
+    "ctx_laps": 291,
+    "lap_distance_m": 4245.0
+  },
+  "9314": {
+    "label": "2023 Las Vegas Qualifying (9314)",
+    "geo": "7 corners",
+    "ctx_laps": 351,
+    "lap_distance_m": 6129.0
+  },
+  "9468": {
+    "label": "2024 Sakhir Qualifying (9468)",
+    "geo": "8 corners",
+    "ctx_laps": 266,
+    "lap_distance_m": 5358.0
+  },
+  "9472": {
+    "label": "2024 Sakhir Race (9472)",
+    "geo": "8 corners",
+    "ctx_laps": 1129,
+    "lap_distance_m": 5361.0
+  },
+  "9476": {
+    "label": "2024 Jeddah Qualifying (9476)",
+    "geo": "7 corners",
+    "ctx_laps": 315,
+    "lap_distance_m": 6089.0
+  },
+  "9480": {
+    "label": "2024 Jeddah Race (9480)",
+    "geo": "7 corners",
+    "ctx_laps": 902,
+    "lap_distance_m": 6092.0
+  },
+  "9484": {
+    "label": "2024 Melbourne Qualifying (9484)",
+    "geo": "7 corners",
+    "ctx_laps": 315,
+    "lap_distance_m": 5219.0
+  },
+  "9488": {
+    "label": "2024 Melbourne Race (9488)",
+    "geo": "7 corners",
+    "ctx_laps": 997,
+    "lap_distance_m": 5222.0
+  },
+  "9492": {
+    "label": "2024 Suzuka Qualifying (9492)",
+    "geo": "6 corners",
+    "ctx_laps": 222,
+    "lap_distance_m": 5752.0
+  },
+  "9496": {
+    "label": "2024 Suzuka Race (9496)",
+    "geo": "7 corners",
+    "ctx_laps": 908,
+    "lap_distance_m": 5758.0
+  },
+  "9498": {
+    "label": "2024 Miami Qualifying (9498)",
+    "geo": "6 corners",
+    "ctx_laps": 317,
+    "lap_distance_m": 5320.0
+  },
+  "9506": {
+    "label": "2024 Miami Sprint (9506)",
+    "geo": "7 corners",
+    "ctx_laps": 344,
+    "lap_distance_m": 5321.0
+  },
+  "9507": {
+    "label": "2024 Miami Race (9507)",
+    "geo": "5 corners",
+    "ctx_laps": 1112,
+    "lap_distance_m": 5323.0
+  },
+  "9511": {
+    "label": "2024 Imola Qualifying (9511)",
+    "geo": "8 corners",
+    "ctx_laps": 285,
+    "lap_distance_m": 4857.0
+  },
+  "9515": {
+    "label": "2024 Imola Race (9515)",
+    "geo": "8 corners",
+    "ctx_laps": 1238,
+    "lap_distance_m": 4864.0
+  },
+  "9519": {
+    "label": "2024 Monaco Qualifying (9519)",
+    "geo": "9 corners",
+    "ctx_laps": 425,
+    "lap_distance_m": 3279.0
+  },
+  "9523": {
+    "label": "2024 Monaco Race (9523)",
+    "geo": "9 corners",
+    "ctx_laps": 1237,
+    "lap_distance_m": 3271.0
+  },
+  "9527": {
+    "label": "2024 Montr\u00e9al Qualifying (9527)",
+    "geo": "7 corners",
+    "ctx_laps": 407,
+    "lap_distance_m": 4296.0
+  },
+  "9531": {
+    "label": "2024 Montr\u00e9al Race (9531)",
+    "geo": "6 corners",
+    "ctx_laps": 1272,
+    "lap_distance_m": 4284.0
+  },
+  "9535": {
+    "label": "2024 Barcelona Qualifying (9535)",
+    "geo": "6 corners",
+    "ctx_laps": 256,
+    "lap_distance_m": 4621.0
+  },
+  "9539": {
+    "label": "2024 Barcelona Race (9539)",
+    "geo": "6 corners",
+    "ctx_laps": 1309,
+    "lap_distance_m": 4609.0
+  },
+  "9541": {
+    "label": "2024 Spielberg Qualifying (9541)",
+    "geo": "6 corners",
+    "ctx_laps": 319,
+    "lap_distance_m": 4292.0
+  },
+  "9549": {
+    "label": "2024 Spielberg Sprint (9549)",
+    "geo": "6 corners",
+    "ctx_laps": 460,
+    "lap_distance_m": 4282.0
+  },
+  "9550": {
+    "label": "2024 Spielberg Race (9550)",
+    "geo": "6 corners",
+    "ctx_laps": 1406,
+    "lap_distance_m": 4284.0
+  },
+  "9554": {
+    "label": "2024 Silverstone Qualifying (9554)",
+    "geo": "6 corners",
+    "ctx_laps": 366,
+    "lap_distance_m": 5819.0
+  },
+  "9558": {
+    "label": "2024 Silverstone Race (9558)",
+    "geo": "8 corners",
+    "ctx_laps": 961,
+    "lap_distance_m": 5829.0
+  },
+  "9562": {
+    "label": "2024 Budapest Qualifying (9562)",
+    "geo": "8 corners",
+    "ctx_laps": 333,
+    "lap_distance_m": 4328.0
+  },
+  "9566": {
+    "label": "2024 Budapest Race (9566)",
+    "geo": "8 corners",
+    "ctx_laps": 1355,
+    "lap_distance_m": 4340.0
+  },
+  "9570": {
+    "label": "2024 Spa-Francorchamps Qualifying (9570)",
+    "geo": "8 corners",
+    "ctx_laps": 347,
+    "lap_distance_m": 6947.0
+  },
+  "9574": {
+    "label": "2024 Spa-Francorchamps Race (9574)",
+    "geo": "7 corners",
+    "ctx_laps": 842,
+    "lap_distance_m": 6918.0
+  },
+  "9578": {
+    "label": "2024 Zandvoort Qualifying (9578)",
+    "geo": "6 corners",
+    "ctx_laps": 289,
+    "lap_distance_m": 4221.0
+  },
+  "9582": {
+    "label": "2024 Zandvoort Race (9582)",
+    "geo": "7 corners",
+    "ctx_laps": 1425,
+    "lap_distance_m": 4229.0
+  },
+  "9586": {
+    "label": "2024 Monza Qualifying (9586)",
+    "geo": "6 corners",
+    "ctx_laps": 275,
+    "lap_distance_m": 5752.0
+  },
+  "9590": {
+    "label": "2024 Monza Race (9590)",
+    "geo": "6 corners",
+    "ctx_laps": 1009,
+    "lap_distance_m": 5715.0
+  },
+  "9594": {
+    "label": "2024 Baku Qualifying (9594)",
+    "geo": "9 corners",
+    "ctx_laps": 310,
+    "lap_distance_m": 5930.0
+  },
+  "9598": {
+    "label": "2024 Baku Race (9598)",
+    "geo": "9 corners",
+    "ctx_laps": 973,
+    "lap_distance_m": 5932.0
+  },
+  "9602": {
+    "label": "2024 Marina Bay Qualifying (9602)",
+    "geo": "11 corners",
+    "ctx_laps": 275,
+    "lap_distance_m": 4890.0
+  },
+  "9606": {
+    "label": "2024 Marina Bay Race (9606)",
+    "geo": "11 corners",
+    "ctx_laps": 1179,
+    "lap_distance_m": 4874.0
+  },
+  "9608": {
+    "label": "2024 Austin Qualifying (9608)",
+    "geo": "8 corners",
+    "ctx_laps": 281,
+    "lap_distance_m": 5439.0
+  },
+  "9616": {
+    "label": "2024 Austin Sprint (9616)",
+    "geo": "8 corners",
+    "ctx_laps": 379,
+    "lap_distance_m": 5426.0
+  },
+  "9617": {
+    "label": "2024 Austin Race (9617)",
+    "geo": "9 corners",
+    "ctx_laps": 1058,
+    "lap_distance_m": 5446.0
+  },
+  "9621": {
+    "label": "2024 Mexico City Qualifying (9621)",
+    "geo": "9 corners",
+    "ctx_laps": 288,
+    "lap_distance_m": 4218.0
+  },
+  "9625": {
+    "label": "2024 Mexico City Race (9625)",
+    "geo": "8 corners",
+    "ctx_laps": 1215,
+    "lap_distance_m": 4234.0
+  },
+  "9627": {
+    "label": "2024 S\u00e3o Paulo Qualifying (9627)",
+    "geo": "6 corners",
+    "ctx_laps": 424,
+    "lap_distance_m": 4235.0
+  },
+  "9635": {
+    "label": "2024 S\u00e3o Paulo Sprint (9635)",
+    "geo": "7 corners",
+    "ctx_laps": 476,
+    "lap_distance_m": 4197.0
+  },
+  "9636": {
+    "label": "2024 S\u00e3o Paulo Race (9636)",
+    "geo": "6 corners",
+    "ctx_laps": 1136,
+    "lap_distance_m": 4230.0
+  },
+  "9640": {
+    "label": "2024 Las Vegas Qualifying (9640)",
+    "geo": "7 corners",
+    "ctx_laps": 346,
+    "lap_distance_m": 6165.0
+  },
+  "9644": {
+    "label": "2024 Las Vegas Race (9644)",
+    "geo": "6 corners",
+    "ctx_laps": 939,
+    "lap_distance_m": 6131.0
+  },
+  "9646": {
+    "label": "2024 Lusail Qualifying (9646)",
+    "geo": "7 corners",
+    "ctx_laps": 373,
+    "lap_distance_m": 5373.0
+  },
+  "9654": {
+    "label": "2024 Lusail Sprint (9654)",
+    "geo": "8 corners",
+    "ctx_laps": 378,
+    "lap_distance_m": 5379.0
+  },
+  "9655": {
+    "label": "2024 Lusail Race (9655)",
+    "geo": "7 corners",
+    "ctx_laps": 944,
+    "lap_distance_m": 5365.0
+  },
+  "9658": {
+    "label": "2024 Yas Island Qualifying (9658)",
+    "geo": "6 corners",
+    "ctx_laps": 260,
+    "lap_distance_m": 5214.0
+  },
+  "9662": {
+    "label": "2024 Yas Island Race (9662)",
+    "geo": "7 corners",
+    "ctx_laps": 1037,
+    "lap_distance_m": 5233.0
+  },
+  "9664": {
+    "label": "2024 Shanghai Qualifying (9664)",
+    "geo": "7 corners",
+    "ctx_laps": 279,
+    "lap_distance_m": 5388.0
+  },
+  "9672": {
+    "label": "2024 Shanghai Sprint (9672)",
+    "geo": "7 corners",
+    "ctx_laps": 379,
+    "lap_distance_m": 5387.0
+  },
+  "9673": {
+    "label": "2024 Shanghai Race (9673)",
+    "geo": "7 corners",
+    "ctx_laps": 1032,
+    "lap_distance_m": 5363.0
+  },
+  "9689": {
+    "label": "2025 Melbourne Qualifying (9689)",
+    "geo": "6 corners",
+    "ctx_laps": 302,
+    "lap_distance_m": 5216.0
+  },
+  "9693": {
+    "label": "2025 Melbourne Race (9693)",
+    "geo": "6 corners",
+    "ctx_laps": 928,
+    "lap_distance_m": 5218.0
+  },
+  "9835": {
+    "label": "2025 Yas Island Qualifying (9835)",
+    "geo": "6 corners",
+    "ctx_laps": 285,
+    "lap_distance_m": 5212.0
+  },
+  "9839": {
+    "label": "2025 Yas Island Race (9839)",
+    "geo": "7 corners",
+    "ctx_laps": 1156,
+    "lap_distance_m": 5199.0
+  },
+  "9845": {
+    "label": "2025 Lusail Sprint (9845)",
+    "geo": "8 corners",
+    "ctx_laps": 380,
+    "lap_distance_m": 5361.0
+  },
+  "9846": {
+    "label": "2025 Lusail Qualifying (9846)",
+    "geo": "7 corners",
+    "ctx_laps": 357,
+    "lap_distance_m": 5372.0
+  },
+  "9850": {
+    "label": "2025 Lusail Race (9850)",
+    "geo": "8 corners",
+    "ctx_laps": 1070,
+    "lap_distance_m": 5366.0
+  },
+  "9854": {
+    "label": "2025 Las Vegas Qualifying (9854)",
+    "geo": "5 corners",
+    "ctx_laps": 374,
+    "lap_distance_m": 6135.0
+  },
+  "9858": {
+    "label": "2025 Las Vegas Race (9858)",
+    "geo": "6 corners",
+    "ctx_laps": 888,
+    "lap_distance_m": 6127.0
+  },
+  "9864": {
+    "label": "2025 S\u00e3o Paulo Sprint (9864)",
+    "geo": "7 corners",
+    "ctx_laps": 444,
+    "lap_distance_m": 4221.0
+  },
+  "9865": {
+    "label": "2025 S\u00e3o Paulo Qualifying (9865)",
+    "geo": "7 corners",
+    "ctx_laps": 314,
+    "lap_distance_m": 4231.0
+  },
+  "9869": {
+    "label": "2025 S\u00e3o Paulo Race (9869)",
+    "geo": "6 corners",
+    "ctx_laps": 1252,
+    "lap_distance_m": 4218.0
+  },
+  "9873": {
+    "label": "2025 Mexico City Qualifying (9873)",
+    "geo": "9 corners",
+    "ctx_laps": 306,
+    "lap_distance_m": 4239.0
+  },
+  "9877": {
+    "label": "2025 Mexico City Race (9877)",
+    "geo": "8 corners",
+    "ctx_laps": 1266,
+    "lap_distance_m": 4243.0
+  },
+  "9883": {
+    "label": "2025 Austin Sprint (9883)",
+    "geo": "9 corners",
+    "ctx_laps": 320,
+    "lap_distance_m": 5438.0
+  },
+  "9884": {
+    "label": "2025 Austin Qualifying (9884)",
+    "geo": "8 corners",
+    "ctx_laps": 284,
+    "lap_distance_m": 5447.0
+  },
+  "9888": {
+    "label": "2025 Austin Race (9888)",
+    "geo": "9 corners",
+    "ctx_laps": 1067,
+    "lap_distance_m": 5440.0
+  },
+  "9892": {
+    "label": "2025 Marina Bay Qualifying (9892)",
+    "geo": "10 corners",
+    "ctx_laps": 297,
+    "lap_distance_m": 4879.0
+  },
+  "9896": {
+    "label": "2025 Marina Bay Race (9896)",
+    "geo": "11 corners",
+    "ctx_laps": 1229,
+    "lap_distance_m": 4892.0
+  },
+  "9904": {
+    "label": "2025 Baku Race (9904)",
+    "geo": "9 corners",
+    "ctx_laps": 968,
+    "lap_distance_m": 5920.0
+  },
+  "9912": {
+    "label": "2025 Monza Race (9912)",
+    "geo": "6 corners",
+    "ctx_laps": 976,
+    "lap_distance_m": 5735.0
+  },
+  "9916": {
+    "label": "2025 Zandvoort Qualifying (9916)",
+    "geo": "5 corners",
+    "ctx_laps": 288,
+    "lap_distance_m": 4234.0
+  },
+  "9920": {
+    "label": "2025 Zandvoort Race (9920)",
+    "geo": "6 corners",
+    "ctx_laps": 1365,
+    "lap_distance_m": 4237.0
+  },
+  "9924": {
+    "label": "2025 Budapest Qualifying (9924)",
+    "geo": "8 corners",
+    "ctx_laps": 263,
+    "lap_distance_m": 4349.0
+  },
+  "9928": {
+    "label": "2025 Budapest Race (9928)",
+    "geo": "9 corners",
+    "ctx_laps": 1369,
+    "lap_distance_m": 4340.0
+  },
+  "9934": {
+    "label": "2025 Spa-Francorchamps Sprint (9934)",
+    "geo": "6 corners",
+    "ctx_laps": 297,
+    "lap_distance_m": 6914.0
+  },
+  "9939": {
+    "label": "2025 Spa-Francorchamps Race (9939)",
+    "geo": "6 corners",
+    "ctx_laps": 879,
+    "lap_distance_m": 6932.0
+  },
+  "9943": {
+    "label": "2025 Silverstone Qualifying (9943)",
+    "geo": "6 corners",
+    "ctx_laps": 290,
+    "lap_distance_m": 5813.0
+  },
+  "9947": {
+    "label": "2025 Silverstone Race (9947)",
+    "geo": "7 corners",
+    "ctx_laps": 827,
+    "lap_distance_m": 5807.0
+  },
+  "9951": {
+    "label": "2025 Spielberg Qualifying (9951)",
+    "geo": "5 corners",
+    "ctx_laps": 310,
+    "lap_distance_m": 4294.0
+  },
+  "9955": {
+    "label": "2025 Spielberg Race (9955)",
+    "geo": "5 corners",
+    "ctx_laps": 1128,
+    "lap_distance_m": 4280.0
+  },
+  "9959": {
+    "label": "2025 Montr\u00e9al Qualifying (9959)",
+    "geo": "6 corners",
+    "ctx_laps": 390,
+    "lap_distance_m": 4313.0
+  },
+  "9963": {
+    "label": "2025 Montr\u00e9al Race (9963)",
+    "geo": "6 corners",
+    "ctx_laps": 1349,
+    "lap_distance_m": 4295.0
+  },
+  "9967": {
+    "label": "2025 Barcelona Qualifying (9967)",
+    "geo": "6 corners",
+    "ctx_laps": 246,
+    "lap_distance_m": 4637.0
+  },
+  "9971": {
+    "label": "2025 Barcelona Race (9971)",
+    "geo": "6 corners",
+    "ctx_laps": 1204,
+    "lap_distance_m": 4611.0
+  },
+  "9975": {
+    "label": "2025 Monaco Qualifying (9975)",
+    "geo": "8 corners",
+    "ctx_laps": 432,
+    "lap_distance_m": 3281.0
+  },
+  "9979": {
+    "label": "2025 Monaco Race (9979)",
+    "geo": "8 corners",
+    "ctx_laps": 1425,
+    "lap_distance_m": 3273.0
+  },
+  "9983": {
+    "label": "2025 Imola Qualifying (9983)",
+    "geo": "7 corners",
+    "ctx_laps": 281,
+    "lap_distance_m": 4869.0
+  },
+  "9987": {
+    "label": "2025 Imola Race (9987)",
+    "geo": "8 corners",
+    "ctx_laps": 1207,
+    "lap_distance_m": 4853.0
+  },
+  "9993": {
+    "label": "2025 Shanghai Sprint (9993)",
+    "geo": "8 corners",
+    "ctx_laps": 380,
+    "lap_distance_m": 5365.0
+  },
+  "9994": {
+    "label": "2025 Shanghai Qualifying (9994)",
+    "geo": "6 corners",
+    "ctx_laps": 313,
+    "lap_distance_m": 5383.0
+  },
+  "9998": {
+    "label": "2025 Shanghai Race (9998)",
+    "geo": "7 corners",
+    "ctx_laps": 1066,
+    "lap_distance_m": 5381.0
+  },
+  "10002": {
+    "label": "2025 Suzuka Qualifying (10002)",
+    "geo": "5 corners",
+    "ctx_laps": 292,
+    "lap_distance_m": 5770.0
+  },
+  "10006": {
+    "label": "2025 Suzuka Race (10006)",
+    "geo": "6 corners",
+    "ctx_laps": 1059,
+    "lap_distance_m": 5749.0
+  },
+  "10010": {
+    "label": "2025 Sakhir Qualifying (10010)",
+    "geo": "8 corners",
+    "ctx_laps": 276,
+    "lap_distance_m": 5364.0
+  },
+  "10014": {
+    "label": "2025 Sakhir Race (10014)",
+    "geo": "8 corners",
+    "ctx_laps": 1129,
+    "lap_distance_m": 5363.0
+  },
+  "10018": {
+    "label": "2025 Jeddah Qualifying (10018)",
+    "geo": "6 corners",
+    "ctx_laps": 289,
+    "lap_distance_m": 6106.0
+  },
+  "10022": {
+    "label": "2025 Jeddah Race (10022)",
+    "geo": "7 corners",
+    "ctx_laps": 899,
+    "lap_distance_m": 6070.0
+  },
+  "10028": {
+    "label": "2025 Miami Gardens Sprint (10028)",
+    "geo": "6 corners",
+    "ctx_laps": 340,
+    "lap_distance_m": 5375.0
+  },
+  "10029": {
+    "label": "2025 Miami Gardens Qualifying (10029)",
+    "geo": "6 corners",
+    "ctx_laps": 313,
+    "lap_distance_m": 5330.0
+  },
+  "10033": {
+    "label": "2025 Miami Gardens Race (10033)",
+    "geo": "6 corners",
+    "ctx_laps": 540,
+    "lap_distance_m": 5304.0
+  },
+  "11230": {
+    "label": "2026 Melbourne Qualifying (11230)",
+    "geo": "5 corners",
+    "ctx_laps": 358,
+    "lap_distance_m": 5233.0
+  },
+  "11234": {
+    "label": "2026 Melbourne Race (11234)",
+    "geo": "6 corners",
+    "ctx_laps": 1006,
+    "lap_distance_m": 5221.0
+  },
+  "11240": {
+    "label": "2026 Shanghai Sprint (11240)",
+    "geo": "8 corners",
+    "ctx_laps": 399,
+    "lap_distance_m": 5363.0
+  },
+  "11241": {
+    "label": "2026 Shanghai Qualifying (11241)",
+    "geo": "9 corners",
+    "ctx_laps": 324,
+    "lap_distance_m": 5392.0
+  },
+  "11245": {
+    "label": "2026 Shanghai Race (11245)",
+    "geo": "8 corners",
+    "ctx_laps": 922,
+    "lap_distance_m": 5380.0
+  },
+  "11249": {
+    "label": "2026 Suzuka Qualifying (11249)",
+    "geo": "6 corners",
+    "ctx_laps": 323,
+    "lap_distance_m": 5391.0
+  },
+  "11253": {
+    "label": "2026 Suzuka Race (11253)",
+    "geo": "7 corners",
+    "ctx_laps": 1108,
+    "lap_distance_m": 5751.0
+  },
+  "11275": {
+    "label": "2026 Miami Gardens Sprint (11275)",
+    "geo": "6 corners",
+    "ctx_laps": 380,
+    "lap_distance_m": 5310.0
+  },
+  "11276": {
+    "label": "2026 Miami Gardens Qualifying (11276)",
+    "geo": "7 corners",
+    "ctx_laps": 322,
+    "lap_distance_m": 5339.0
+  },
+  "11280": {
+    "label": "2026 Miami Gardens Race (11280)",
+    "geo": "5 corners",
+    "ctx_laps": 1042,
+    "lap_distance_m": 5319.0
+  },
+  "11286": {
+    "label": "2026 Montr\u00e9al Sprint (11286)",
+    "geo": "5 corners",
+    "ctx_laps": 490,
+    "lap_distance_m": 4305.0
+  },
+  "11287": {
+    "label": "2026 Montr\u00e9al Qualifying (11287)",
+    "geo": "6 corners",
+    "ctx_laps": 455,
+    "lap_distance_m": 4318.0
+  },
+  "11291": {
+    "label": "2026 Montr\u00e9al Race (11291)",
+    "geo": "6 corners",
+    "ctx_laps": 1212,
+    "lap_distance_m": 4331.0
+  },
+  "11295": {
+    "label": "2026 Monte Carlo Qualifying (11295)",
+    "geo": "8 corners",
+    "ctx_laps": 483,
+    "lap_distance_m": 3272.0
+  },
+  "11299": {
+    "label": "2026 Monte Carlo Race (11299)",
+    "geo": "FAILED/none",
+    "ctx_laps": 1452
+  },
+  "11303": {
+    "label": "2026 Barcelona Qualifying (11303)",
+    "geo": "6 corners",
+    "ctx_laps": 254,
+    "lap_distance_m": 4618.0
+  },
+  "11307": {
+    "label": "2026 Barcelona Race (11307)",
+    "geo": "6 corners",
+    "ctx_laps": 1241,
+    "lap_distance_m": 4637.0
+  },
+  "11311": {
+    "label": "2026 Spielberg Qualifying (11311)",
+    "geo": "6 corners",
+    "ctx_laps": 289,
+    "lap_distance_m": 4285.0
+  },
+  "11315": {
+    "label": "2026 Spielberg Race (11315)",
+    "geo": "7 corners",
+    "ctx_laps": 1342,
+    "lap_distance_m": 4272.0
+  },
+  "11321": {
+    "label": "2026 Silverstone Sprint (11321)",
+    "geo": "7 corners",
+    "ctx_laps": 372,
+    "lap_distance_m": 5811.0
+  },
+  "11322": {
+    "label": "2026 Silverstone Qualifying (11322)",
+    "geo": "7 corners",
+    "ctx_laps": 308,
+    "lap_distance_m": 5819.0
+  },
+  "11326": {
+    "label": "2026 Silverstone Race (11326)",
+    "geo": "7 corners",
+    "ctx_laps": 1114,
+    "lap_distance_m": 5822.0
+  },
+  "11330": {
+    "label": "2026 Spa-Francorchamps Qualifying (11330)",
+    "geo": "6 corners",
+    "ctx_laps": 268,
+    "lap_distance_m": 6944.0
+  },
+  "11334": {
+    "label": "2026 Spa-Francorchamps Race (11334)",
+    "geo": "7 corners",
+    "ctx_laps": 875,
+    "lap_distance_m": 6919.0
+  },
+  "11338": {
+    "label": "2026 Budapest Qualifying (11338)",
+    "geo": "9 corners",
+    "ctx_laps": 298,
+    "lap_distance_m": 4322.0
+  },
+  "11342": {
+    "label": "2026 Budapest Race (11342)",
+    "geo": "11 corners",
+    "ctx_laps": 1432,
+    "lap_distance_m": 4086.0
+  },
+  "11348": {
+    "label": "2026 Zandvoort Sprint (11348)",
+    "geo": "8 corners",
+    "ctx_laps": 506,
+    "lap_distance_m": 4213.0
+  },
+  "11349": {
+    "label": "2026 Zandvoort Qualifying (11349)",
+    "geo": "6 corners",
+    "ctx_laps": 375,
+    "lap_distance_m": 4221.0
+  },
+  "11353": {
+    "label": "2026 Zandvoort Race (11353)",
+    "geo": "7 corners",
+    "ctx_laps": 1372,
+    "lap_distance_m": 4207.0
+  },
+  "11357": {
+    "label": "2026 Monza Qualifying (11357)",
+    "geo": "6 corners",
+    "ctx_laps": 306,
+    "lap_distance_m": 5886.0
+  },
+  "11361": {
+    "label": "2026 Monza Race (11361)",
+    "geo": "6 corners",
+    "ctx_laps": 1055,
+    "lap_distance_m": 5759.0
+  },
+  "11365": {
+    "label": "2026 Madrid Qualifying (11365)",
+    "geo": "8 corners",
+    "ctx_laps": 311,
+    "lap_distance_m": 5333.0
+  },
+  "11369": {
+    "label": "2026 Madrid Race (11369)",
+    "geo": "8 corners",
+    "ctx_laps": 1109,
+    "lap_distance_m": 5323.0
+  },
+  "11373": {
+    "label": "2026 Baku Qualifying (11373)",
+    "geo": "9 corners",
+    "ctx_laps": 372,
+    "lap_distance_m": 5946.0
+  },
+  "11377": {
+    "label": "2026 Baku Race (11377)",
+    "geo": "9 corners",
+    "ctx_laps": 983,
+    "lap_distance_m": 5924.0
+  },
+  "11383": {
+    "label": "2026 Marina Bay Sprint (11383)",
+    "geo": "12 corners",
+    "ctx_laps": 320,
+    "lap_distance_m": 4867.0
+  },
+  "11388": {
+    "label": "2026 Marina Bay Race (11388)",
+    "geo": "12 corners",
+    "ctx_laps": 1240,
+    "lap_distance_m": 4881.0
+  },
+  "11392": {
+    "label": "2026 Austin Qualifying (11392)",
+    "geo": "8 corners",
+    "ctx_laps": 278,
+    "lap_distance_m": 5440.0
+  },
+  "11396": {
+    "label": "2026 Austin Race (11396)",
+    "geo": "9 corners",
+    "ctx_laps": 1166,
+    "lap_distance_m": 5432.0
+  },
+  "11400": {
+    "label": "2026 Mexico City Qualifying (11400)",
+    "geo": "8 corners",
+    "ctx_laps": 365,
+    "lap_distance_m": 4237.0
+  },
+  "11404": {
+    "label": "2026 Mexico City Race (11404)",
+    "geo": "8 corners",
+    "ctx_laps": 1369,
+    "lap_distance_m": 4233.0
+  },
+  "11408": {
+    "label": "2026 S\u00e3o Paulo Qualifying (11408)",
+    "geo": "6 corners",
+    "ctx_laps": 390,
+    "lap_distance_m": 4218.0
+  },
+  "11412": {
+    "label": "2026 S\u00e3o Paulo Race (11412)",
+    "geo": "7 corners",
+    "ctx_laps": 1437,
+    "lap_distance_m": 4229.0
+  },
+  "11416": {
+    "label": "2026 Las Vegas Qualifying (11416)",
+    "geo": "6 corners",
+    "ctx_laps": 393,
+    "lap_distance_m": 6133.0
+  },
+  "11420": {
+    "label": "2026 Las Vegas Race (11420)",
+    "geo": "8 corners",
+    "ctx_laps": 988,
+    "lap_distance_m": 6152.0
+  },
+  "11424": {
+    "label": "2026 Lusail Qualifying (11424)",
+    "geo": "7 corners",
+    "ctx_laps": 275,
+    "lap_distance_m": 5376.0
+  },
+  "11428": {
+    "label": "2026 Lusail Race (11428)",
+    "geo": "7 corners",
+    "ctx_laps": 1135,
+    "lap_distance_m": 5370.0
+  },
+  "11432": {
+    "label": "2026 Yas Marina Qualifying (11432)",
+    "geo": "6 corners",
+    "ctx_laps": 304,
+    "lap_distance_m": 5215.0
+  },
+  "11436": {
+    "label": "2026 Yas Marina Race (11436)",
+    "geo": "6 corners",
+    "ctx_laps": 1157,
+    "lap_distance_m": 5210.0
+  },
+  "11730": {
+    "label": "2026 Kuala Lumpur Qualifying (11730)",
+    "geo": "7 corners",
+    "ctx_laps": 239,
+    "lap_distance_m": 5469.0
+  },
+  "11731": {
+    "label": "2026 Kuala Lumpur Race (11731)",
+    "geo": "7 corners",
+    "ctx_laps": 1145,
+    "lap_distance_m": 5448.0
+  }
+}
