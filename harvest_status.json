@@ -1,0 +1,1060 @@
+{
+  "7768": {
+    "label": "2023 Sakhir Qualifying (7768)",
+    "result": "634 traces",
+    "seconds": 104
+  },
+  "7953": {
+    "label": "2023 Sakhir Race (7953)",
+    "result": "6624 traces",
+    "seconds": 128
+  },
+  "7775": {
+    "label": "2023 Jeddah Qualifying (7775)",
+    "result": "665 traces",
+    "seconds": 108
+  },
+  "7779": {
+    "label": "2023 Jeddah Race (7779)",
+    "result": "5627 traces",
+    "seconds": 134
+  },
+  "7783": {
+    "label": "2023 Melbourne Qualifying (7783)",
+    "result": "813 traces",
+    "seconds": 103
+  },
+  "7787": {
+    "label": "2023 Melbourne Race (7787)",
+    "result": "5056 traces",
+    "seconds": 142
+  },
+  "9064": {
+    "label": "2023 Baku Qualifying (9064)",
+    "result": "958 traces",
+    "seconds": 105
+  },
+  "9069": {
+    "label": "2023 Baku Sprint (9069)",
+    "result": "1896 traces",
+    "seconds": 92
+  },
+  "9070": {
+    "label": "2023 Baku Race (9070)",
+    "result": "7596 traces",
+    "seconds": 132
+  },
+  "9074": {
+    "label": "2023 Miami Qualifying (9074)",
+    "result": "655 traces",
+    "seconds": 103
+  },
+  "9078": {
+    "label": "2023 Miami Race (9078)",
+    "result": "7112 traces",
+    "seconds": 129
+  },
+  "9082": {
+    "label": "2023 Imola Qualifying (9082)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/drivers?session_key=9082"
+  },
+  "9086": {
+    "label": "2023 Imola Race (9086)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/drivers?session_key=9086"
+  },
+  "9090": {
+    "label": "2023 Monaco Qualifying (9090)",
+    "result": "1211 traces",
+    "seconds": 104
+  },
+  "9094": {
+    "label": "2023 Monaco Race (9094)",
+    "result": "8043 traces",
+    "seconds": 134
+  },
+  "9098": {
+    "label": "2023 Barcelona Qualifying (9098)",
+    "result": "641 traces",
+    "seconds": 104
+  },
+  "9102": {
+    "label": "2023 Barcelona Race (9102)",
+    "result": "6752 traces",
+    "seconds": 131
+  },
+  "9106": {
+    "label": "2023 Montr\u00e9al Qualifying (9106)",
+    "result": "624 traces",
+    "seconds": 107
+  },
+  "9110": {
+    "label": "2023 Montr\u00e9al Race (9110)",
+    "result": "6670 traces",
+    "seconds": 137
+  },
+  "9112": {
+    "label": "2023 Spielberg Qualifying (9112)",
+    "result": "671 traces",
+    "seconds": 126
+  },
+  "9117": {
+    "label": "2023 Spielberg Sprint (9117)",
+    "result": "429 traces",
+    "seconds": 62
+  },
+  "9118": {
+    "label": "2023 Spielberg Race (9118)",
+    "result": "6366 traces",
+    "seconds": 123
+  },
+  "9122": {
+    "label": "2023 Silverstone Qualifying (9122)",
+    "result": "819 traces",
+    "seconds": 99
+  },
+  "9126": {
+    "label": "2023 Silverstone Race (9126)",
+    "result": "6054 traces",
+    "seconds": 117
+  },
+  "9129": {
+    "label": "2023 Budapest Qualifying (9129)",
+    "result": "964 traces",
+    "seconds": 93
+  },
+  "9133": {
+    "label": "2023 Budapest Race (9133)",
+    "result": "9519 traces",
+    "seconds": 112
+  },
+  "9135": {
+    "label": "2023 Spa-Francorchamps Qualifying (9135)",
+    "result": "268 traces",
+    "seconds": 57
+  },
+  "9140": {
+    "label": "2023 Spa-Francorchamps Sprint (9140)",
+    "result": "1048 traces",
+    "seconds": 99
+  },
+  "9141": {
+    "label": "2023 Spa-Francorchamps Race (9141)",
+    "result": "4525 traces",
+    "seconds": 113
+  },
+  "9145": {
+    "label": "2023 Zandvoort Qualifying (9145)",
+    "result": "90 traces",
+    "seconds": 48
+  },
+  "9149": {
+    "label": "2023 Zandvoort Race (9149)",
+    "result": "5301 traces",
+    "seconds": 129
+  },
+  "9153": {
+    "label": "2023 Monza Qualifying (9153)",
+    "result": "656 traces",
+    "seconds": 93
+  },
+  "9157": {
+    "label": "2023 Monza Race (9157)",
+    "result": "5333 traces",
+    "seconds": 118
+  },
+  "9161": {
+    "label": "2023 Marina Bay Qualifying (9161)",
+    "result": "870 traces",
+    "seconds": 99
+  },
+  "9165": {
+    "label": "2023 Marina Bay Race (9165)",
+    "result": "9983 traces",
+    "seconds": 115
+  },
+  "9169": {
+    "label": "2023 Suzuka Qualifying (9169)",
+    "result": "463 traces",
+    "seconds": 94
+  },
+  "9173": {
+    "label": "2023 Suzuka Race (9173)",
+    "result": "4409 traces",
+    "seconds": 119
+  },
+  "9215": {
+    "label": "2023 Lusail Qualifying (9215)",
+    "result": "936 traces",
+    "seconds": 98
+  },
+  "9220": {
+    "label": "2023 Lusail Sprint (9220)",
+    "result": "1273 traces",
+    "seconds": 93
+  },
+  "9221": {
+    "label": "2023 Lusail Race (9221)",
+    "result": "5635 traces",
+    "seconds": 112
+  },
+  "9207": {
+    "label": "2023 Austin Qualifying (9207)",
+    "result": "828 traces",
+    "seconds": 95
+  },
+  "9212": {
+    "label": "2023 Austin Sprint (9212)",
+    "result": "3184 traces",
+    "seconds": 100
+  },
+  "9213": {
+    "label": "2023 Austin Race (9213)",
+    "result": "8104 traces",
+    "seconds": 124
+  },
+  "9177": {
+    "label": "2023 Mexico City Qualifying (9177)",
+    "result": "657 traces",
+    "seconds": 93
+  },
+  "9181": {
+    "label": "2023 Mexico City Race (9181)",
+    "result": "8928 traces",
+    "seconds": 127
+  },
+  "9304": {
+    "label": "2023 S\u00e3o Paulo Qualifying (9304)",
+    "result": "618 traces",
+    "seconds": 95
+  },
+  "9204": {
+    "label": "2023 S\u00e3o Paulo Sprint (9204)",
+    "result": "2833 traces",
+    "seconds": 106
+  },
+  "9205": {
+    "label": "2023 S\u00e3o Paulo Race (9205)",
+    "result": "5886 traces",
+    "seconds": 112
+  },
+  "9314": {
+    "label": "2023 Las Vegas Qualifying (9314)",
+    "result": "675 traces",
+    "seconds": 92
+  },
+  "9189": {
+    "label": "2023 Las Vegas Race (9189)",
+    "result": "4793 traces",
+    "seconds": 103
+  },
+  "9193": {
+    "label": "2023 Yas Island Qualifying (9193)",
+    "result": "459 traces",
+    "seconds": 92
+  },
+  "9197": {
+    "label": "2023 Yas Island Race (9197)",
+    "result": "6812 traces",
+    "seconds": 125
+  },
+  "9468": {
+    "label": "2024 Sakhir Qualifying (9468)",
+    "result": "678 traces",
+    "seconds": 91
+  },
+  "9472": {
+    "label": "2024 Sakhir Race (9472)",
+    "result": "7940 traces",
+    "seconds": 121
+  },
+  "9476": {
+    "label": "2024 Jeddah Qualifying (9476)",
+    "result": "622 traces",
+    "seconds": 95
+  },
+  "9480": {
+    "label": "2024 Jeddah Race (9480)",
+    "result": "5609 traces",
+    "seconds": 118
+  },
+  "9484": {
+    "label": "2024 Melbourne Qualifying (9484)",
+    "result": "611 traces",
+    "seconds": 91
+  },
+  "9488": {
+    "label": "2024 Melbourne Race (9488)",
+    "result": "5499 traces",
+    "seconds": 111
+  },
+  "9492": {
+    "label": "2024 Suzuka Qualifying (9492)",
+    "result": "468 traces",
+    "seconds": 91
+  },
+  "9496": {
+    "label": "2024 Suzuka Race (9496)",
+    "result": "4990 traces",
+    "seconds": 116
+  },
+  "9672": {
+    "label": "2024 Shanghai Sprint (9672)",
+    "result": "2705 traces",
+    "seconds": 97
+  },
+  "9664": {
+    "label": "2024 Shanghai Qualifying (9664)",
+    "result": "571 traces",
+    "seconds": 99
+  },
+  "9673": {
+    "label": "2024 Shanghai Race (9673)",
+    "result": "5602 traces",
+    "seconds": 122
+  },
+  "9506": {
+    "label": "2024 Miami Sprint (9506)",
+    "result": "1802 traces",
+    "seconds": 87
+  },
+  "9498": {
+    "label": "2024 Miami Qualifying (9498)",
+    "result": "672 traces",
+    "seconds": 91
+  },
+  "9507": {
+    "label": "2024 Miami Race (9507)",
+    "result": "5873 traces",
+    "seconds": 118
+  },
+  "9511": {
+    "label": "2024 Imola Qualifying (9511)",
+    "result": "662 traces",
+    "seconds": 89
+  },
+  "9515": {
+    "label": "2024 Imola Race (9515)",
+    "result": "9037 traces",
+    "seconds": 117
+  },
+  "9519": {
+    "label": "2024 Monaco Qualifying (9519)",
+    "result": "1246 traces",
+    "seconds": 91
+  },
+  "9523": {
+    "label": "2024 Monaco Race (9523)",
+    "result": "4855 traces",
+    "seconds": 106
+  },
+  "9527": {
+    "label": "2024 Montr\u00e9al Qualifying (9527)",
+    "result": "785 traces",
+    "seconds": 91
+  },
+  "9531": {
+    "label": "2024 Montr\u00e9al Race (9531)",
+    "result": "1261 traces",
+    "seconds": 94
+  },
+  "9535": {
+    "label": "2024 Barcelona Qualifying (9535)",
+    "result": "513 traces",
+    "seconds": 89
+  },
+  "9539": {
+    "label": "2024 Barcelona Race (9539)",
+    "result": "7142 traces",
+    "seconds": 120
+  },
+  "9549": {
+    "label": "2024 Spielberg Sprint (9549)",
+    "result": "2664 traces",
+    "seconds": 95
+  },
+  "9541": {
+    "label": "2024 Spielberg Qualifying (9541)",
+    "result": "585 traces",
+    "seconds": 91
+  },
+  "9550": {
+    "label": "2024 Spielberg Race (9550)",
+    "result": "7307 traces",
+    "seconds": 121
+  },
+  "9554": {
+    "label": "2024 Silverstone Qualifying (9554)",
+    "result": "577 traces",
+    "seconds": 72
+  },
+  "9558": {
+    "label": "2024 Silverstone Race (9558)",
+    "result": "4141 traces",
+    "seconds": 111
+  },
+  "9562": {
+    "label": "2024 Budapest Qualifying (9562)",
+    "result": "893 traces",
+    "seconds": 97
+  },
+  "9566": {
+    "label": "2024 Budapest Race (9566)",
+    "result": "10095 traces",
+    "seconds": 124
+  },
+  "9570": {
+    "label": "2024 Spa-Francorchamps Qualifying (9570)",
+    "result": "1086 traces",
+    "seconds": 107
+  },
+  "9574": {
+    "label": "2024 Spa-Francorchamps Race (9574)",
+    "result": "5802 traces",
+    "seconds": 112
+  },
+  "9578": {
+    "label": "2024 Zandvoort Qualifying (9578)",
+    "result": "601 traces",
+    "seconds": 87
+  },
+  "9582": {
+    "label": "2024 Zandvoort Race (9582)",
+    "result": "9467 traces",
+    "seconds": 119
+  },
+  "9590": {
+    "label": "2024 Monza Race (9590)",
+    "result": "5397 traces",
+    "seconds": 112
+  },
+  "9594": {
+    "label": "2024 Baku Qualifying (9594)",
+    "result": "901 traces",
+    "seconds": 91
+  },
+  "9598": {
+    "label": "2024 Baku Race (9598)",
+    "result": "7825 traces",
+    "seconds": 115
+  },
+  "9602": {
+    "label": "2024 Marina Bay Qualifying (9602)",
+    "result": "818 traces",
+    "seconds": 94
+  },
+  "9606": {
+    "label": "2024 Marina Bay Race (9606)",
+    "result": "11878 traces",
+    "seconds": 123
+  },
+  "9616": {
+    "label": "2024 Austin Sprint (9616)",
+    "result": "3237 traces",
+    "seconds": 93
+  },
+  "9608": {
+    "label": "2024 Austin Qualifying (9608)",
+    "result": "666 traces",
+    "seconds": 92
+  },
+  "9617": {
+    "label": "2024 Austin Race (9617)",
+    "result": "8290 traces",
+    "seconds": 115
+  },
+  "9621": {
+    "label": "2024 Mexico City Qualifying (9621)",
+    "result": "726 traces",
+    "seconds": 93
+  },
+  "9625": {
+    "label": "2024 Mexico City Race (9625)",
+    "result": "7937 traces",
+    "seconds": 110
+  },
+  "9635": {
+    "label": "2024 S\u00e3o Paulo Sprint (9635)",
+    "result": "2716 traces",
+    "seconds": 92
+  },
+  "9627": {
+    "label": "2024 S\u00e3o Paulo Qualifying (9627)",
+    "result": "335 traces",
+    "seconds": 66
+  },
+  "9636": {
+    "label": "2024 S\u00e3o Paulo Race (9636)",
+    "result": "4577 traces",
+    "seconds": 124
+  },
+  "9640": {
+    "label": "2024 Las Vegas Qualifying (9640)",
+    "result": "633 traces",
+    "seconds": 102
+  },
+  "9644": {
+    "label": "2024 Las Vegas Race (9644)",
+    "result": "5113 traces",
+    "seconds": 122
+  },
+  "9654": {
+    "label": "2024 Lusail Sprint (9654)",
+    "result": "2764 traces",
+    "seconds": 97
+  },
+  "9646": {
+    "label": "2024 Lusail Qualifying (9646)",
+    "result": "811 traces",
+    "seconds": 93
+  },
+  "9655": {
+    "label": "2024 Lusail Race (9655)",
+    "result": "5003 traces",
+    "seconds": 105
+  },
+  "9658": {
+    "label": "2024 Yas Island Qualifying (9658)",
+    "result": "431 traces",
+    "seconds": 92
+  },
+  "9662": {
+    "label": "2024 Yas Island Race (9662)",
+    "result": "5597 traces",
+    "seconds": 112
+  },
+  "9689": {
+    "label": "2025 Melbourne Qualifying (9689)",
+    "result": "568 traces",
+    "seconds": 88
+  },
+  "9693": {
+    "label": "2025 Melbourne Race (9693)",
+    "result": "299 traces",
+    "seconds": 106
+  },
+  "9993": {
+    "label": "2025 Shanghai Sprint (9993)",
+    "result": "2607 traces",
+    "seconds": 94
+  },
+  "9994": {
+    "label": "2025 Shanghai Qualifying (9994)",
+    "result": "633 traces",
+    "seconds": 93
+  },
+  "9998": {
+    "label": "2025 Shanghai Race (9998)",
+    "result": "6931 traces",
+    "seconds": 118
+  },
+  "10002": {
+    "label": "2025 Suzuka Qualifying (10002)",
+    "result": "588 traces",
+    "seconds": 93
+  },
+  "10006": {
+    "label": "2025 Suzuka Race (10006)",
+    "result": "6419 traces",
+    "seconds": 115
+  },
+  "10010": {
+    "label": "2025 Sakhir Qualifying (10010)",
+    "result": "654 traces",
+    "seconds": 95
+  },
+  "10014": {
+    "label": "2025 Sakhir Race (10014)",
+    "result": "7767 traces",
+    "seconds": 123
+  },
+  "10018": {
+    "label": "2025 Jeddah Qualifying (10018)",
+    "result": "583 traces",
+    "seconds": 92
+  },
+  "10022": {
+    "label": "2025 Jeddah Race (10022)",
+    "result": "5635 traces",
+    "seconds": 118
+  },
+  "10028": {
+    "label": "2025 Miami Gardens Sprint (10028)",
+    "result": "609 traces",
+    "seconds": 98
+  },
+  "10029": {
+    "label": "2025 Miami Gardens Qualifying (10029)",
+    "result": "609 traces",
+    "seconds": 97
+  },
+  "10033": {
+    "label": "2025 Miami Gardens Race (10033)",
+    "result": "2972 traces",
+    "seconds": 128
+  },
+  "9983": {
+    "label": "2025 Imola Qualifying (9983)",
+    "result": "636 traces",
+    "seconds": 99
+  },
+  "9987": {
+    "label": "2025 Imola Race (9987)",
+    "result": "7371 traces",
+    "seconds": 122
+  },
+  "9975": {
+    "label": "2025 Monaco Qualifying (9975)",
+    "result": "1154 traces",
+    "seconds": 93
+  },
+  "9979": {
+    "label": "2025 Monaco Race (9979)",
+    "result": "7011 traces",
+    "seconds": 121
+  },
+  "9967": {
+    "label": "2025 Barcelona Qualifying (9967)",
+    "result": "474 traces",
+    "seconds": 89
+  },
+  "9971": {
+    "label": "2025 Barcelona Race (9971)",
+    "result": "3115 traces",
+    "seconds": 109
+  },
+  "9959": {
+    "label": "2025 Montr\u00e9al Qualifying (9959)",
+    "result": "686 traces",
+    "seconds": 91
+  },
+  "9963": {
+    "label": "2025 Montr\u00e9al Race (9963)",
+    "result": "7137 traces",
+    "seconds": 120
+  },
+  "9951": {
+    "label": "2025 Spielberg Qualifying (9951)",
+    "result": "571 traces",
+    "seconds": 93
+  },
+  "9955": {
+    "label": "2025 Spielberg Race (9955)",
+    "result": "5994 traces",
+    "seconds": 104
+  },
+  "9943": {
+    "label": "2025 Silverstone Qualifying (9943)",
+    "result": "571 traces",
+    "seconds": 107
+  },
+  "9947": {
+    "label": "2025 Silverstone Race (9947)",
+    "result": "1033 traces",
+    "seconds": 90
+  },
+  "9934": {
+    "label": "2025 Spa-Francorchamps Sprint (9934)",
+    "result": "2317 traces",
+    "seconds": 92
+  },
+  "9935": {
+    "label": "2025 Spa-Francorchamps Qualifying (9935)",
+    "result": "590 traces",
+    "seconds": 92
+  },
+  "9939": {
+    "label": "2025 Spa-Francorchamps Race (9939)",
+    "result": "4604 traces",
+    "seconds": 137
+  },
+  "9924": {
+    "label": "2025 Budapest Qualifying (9924)",
+    "result": "742 traces",
+    "seconds": 95
+  },
+  "9928": {
+    "label": "2025 Budapest Race (9928)",
+    "result": "11538 traces",
+    "seconds": 123
+  },
+  "9916": {
+    "label": "2025 Zandvoort Qualifying (9916)",
+    "result": "600 traces",
+    "seconds": 89
+  },
+  "9920": {
+    "label": "2025 Zandvoort Race (9920)",
+    "result": "6947 traces",
+    "seconds": 126
+  },
+  "9912": {
+    "label": "2025 Monza Race (9912)",
+    "result": "5430 traces",
+    "seconds": 112
+  },
+  "9900": {
+    "label": "2025 Baku Qualifying (9900)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/laps?session_key=9900"
+  },
+  "9904": {
+    "label": "2025 Baku Race (9904)",
+    "result": "7722 traces",
+    "seconds": 118
+  },
+  "9892": {
+    "label": "2025 Marina Bay Qualifying (9892)",
+    "result": "816 traces",
+    "seconds": 96
+  },
+  "9896": {
+    "label": "2025 Marina Bay Race (9896)",
+    "result": "11840 traces",
+    "seconds": 127
+  },
+  "9883": {
+    "label": "2025 Austin Sprint (9883)",
+    "result": "1539 traces",
+    "seconds": 86
+  },
+  "9884": {
+    "label": "2025 Austin Qualifying (9884)",
+    "result": "622 traces",
+    "seconds": 101
+  },
+  "9888": {
+    "label": "2025 Austin Race (9888)",
+    "result": "8654 traces",
+    "seconds": 124
+  },
+  "9873": {
+    "label": "2025 Mexico City Qualifying (9873)",
+    "result": "802 traces",
+    "seconds": 97
+  },
+  "9877": {
+    "label": "2025 Mexico City Race (9877)",
+    "result": "9128 traces",
+    "seconds": 128
+  },
+  "9864": {
+    "label": "2025 S\u00e3o Paulo Sprint (9864)",
+    "result": "2261 traces",
+    "seconds": 106
+  },
+  "9865": {
+    "label": "2025 S\u00e3o Paulo Qualifying (9865)",
+    "result": "626 traces",
+    "seconds": 91
+  },
+  "9869": {
+    "label": "2025 S\u00e3o Paulo Race (9869)",
+    "result": "6603 traces",
+    "seconds": 112
+  },
+  "9854": {
+    "label": "2025 Las Vegas Qualifying (9854)",
+    "result": "645 traces",
+    "seconds": 73
+  },
+  "9858": {
+    "label": "2025 Las Vegas Race (9858)",
+    "result": "4919 traces",
+    "seconds": 108
+  },
+  "9845": {
+    "label": "2025 Lusail Sprint (9845)",
+    "result": "2901 traces",
+    "seconds": 95
+  },
+  "9846": {
+    "label": "2025 Lusail Qualifying (9846)",
+    "result": "869 traces",
+    "seconds": 94
+  },
+  "9850": {
+    "label": "2025 Lusail Race (9850)",
+    "result": "7136 traces",
+    "seconds": 127
+  },
+  "9835": {
+    "label": "2025 Yas Island Qualifying (9835)",
+    "result": "486 traces",
+    "seconds": 92
+  },
+  "9839": {
+    "label": "2025 Yas Island Race (9839)",
+    "result": "6910 traces",
+    "seconds": 127
+  },
+  "11230": {
+    "label": "2026 Melbourne Qualifying (11230)",
+    "result": "609 traces",
+    "seconds": 95
+  },
+  "11234": {
+    "label": "2026 Melbourne Race (11234)",
+    "result": "5332 traces",
+    "seconds": 125
+  },
+  "11240": {
+    "label": "2026 Shanghai Sprint (11240)",
+    "result": "2473 traces",
+    "seconds": 107
+  },
+  "11241": {
+    "label": "2026 Shanghai Qualifying (11241)",
+    "result": "826 traces",
+    "seconds": 103
+  },
+  "11245": {
+    "label": "2026 Shanghai Race (11245)",
+    "result": "6379 traces",
+    "seconds": 111
+  },
+  "11249": {
+    "label": "2026 Suzuka Qualifying (11249)",
+    "result": "722 traces",
+    "seconds": 105
+  },
+  "11253": {
+    "label": "2026 Suzuka Race (11253)",
+    "result": "6634 traces",
+    "seconds": 174
+  },
+  "11257": {
+    "label": "2026 Sakhir Qualifying (11257)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/laps?session_key=11257"
+  },
+  "11261": {
+    "label": "2026 Sakhir Race (11261)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/laps?session_key=11261"
+  },
+  "11265": {
+    "label": "2026 Jeddah Qualifying (11265)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/laps?session_key=11265"
+  },
+  "11269": {
+    "label": "2026 Jeddah Race (11269)",
+    "result": "FAILED 404 Client Error: Not Found for url: https://api.openf1.org/v1/laps?session_key=11269"
+  },
+  "11275": {
+    "label": "2026 Miami Gardens Sprint (11275)",
+    "result": "2149 traces",
+    "seconds": 96
+  },
+  "11276": {
+    "label": "2026 Miami Gardens Qualifying (11276)",
+    "result": "609 traces",
+    "seconds": 102
+  },
+  "11280": {
+    "label": "2026 Miami Gardens Race (11280)",
+    "result": "5208 traces",
+    "seconds": 132
+  },
+  "11286": {
+    "label": "2026 Montr\u00e9al Sprint (11286)",
+    "result": "2699 traces",
+    "seconds": 103
+  },
+  "11287": {
+    "label": "2026 Montr\u00e9al Qualifying (11287)",
+    "result": "758 traces",
+    "seconds": 102
+  },
+  "11291": {
+    "label": "2026 Montr\u00e9al Race (11291)",
+    "result": "5322 traces",
+    "seconds": 121
+  },
+  "11295": {
+    "label": "2026 Monte Carlo Qualifying (11295)",
+    "result": "1159 traces",
+    "seconds": 109
+  },
+  "11299": {
+    "label": "2026 Monte Carlo Race (11299)",
+    "result": "4614 traces",
+    "seconds": 126
+  },
+  "11303": {
+    "label": "2026 Barcelona Qualifying (11303)",
+    "result": "476 traces",
+    "seconds": 103
+  },
+  "11307": {
+    "label": "2026 Barcelona Race (11307)",
+    "result": "6594 traces",
+    "seconds": 122
+  },
+  "11311": {
+    "label": "2026 Spielberg Qualifying (11311)",
+    "result": "531 traces",
+    "seconds": 103
+  },
+  "11315": {
+    "label": "2026 Spielberg Race (11315)",
+    "result": "7451 traces",
+    "seconds": 131
+  },
+  "11321": {
+    "label": "2026 Silverstone Sprint (11321)",
+    "result": "2646 traces",
+    "seconds": 101
+  },
+  "11322": {
+    "label": "2026 Silverstone Qualifying (11322)",
+    "result": "698 traces",
+    "seconds": 106
+  },
+  "11326": {
+    "label": "2026 Silverstone Race (11326)",
+    "result": "6445 traces",
+    "seconds": 135
+  },
+  "11330": {
+    "label": "2026 Spa-Francorchamps Qualifying (11330)",
+    "result": "550 traces",
+    "seconds": 107
+  },
+  "11334": {
+    "label": "2026 Spa-Francorchamps Race (11334)",
+    "result": "4929 traces",
+    "seconds": 125
+  },
+  "11338": {
+    "label": "2026 Budapest Qualifying (11338)",
+    "result": "826 traces",
+    "seconds": 104
+  },
+  "11342": {
+    "label": "2026 Budapest Race (11342)",
+    "result": "9737 traces",
+    "seconds": 128
+  },
+  "11348": {
+    "label": "2026 Zandvoort Sprint (11348)",
+    "result": "3656 traces",
+    "seconds": 107
+  },
+  "11349": {
+    "label": "2026 Zandvoort Qualifying (11349)",
+    "result": "719 traces",
+    "seconds": 102
+  },
+  "11353": {
+    "label": "2026 Zandvoort Race (11353)",
+    "result": "7300 traces",
+    "seconds": 134
+  },
+  "11361": {
+    "label": "2026 Monza Race (11361)",
+    "result": "5293 traces",
+    "seconds": 130
+  },
+  "11365": {
+    "label": "2026 Madrid Qualifying (11365)",
+    "result": "755 traces",
+    "seconds": 95
+  },
+  "11369": {
+    "label": "2026 Madrid Race (11369)",
+    "result": "6895 traces",
+    "seconds": 132
+  },
+  "11373": {
+    "label": "2026 Baku Qualifying (11373)",
+    "result": "1012 traces",
+    "seconds": 102
+  },
+  "11377": {
+    "label": "2026 Baku Race (11377)",
+    "result": "7033 traces",
+    "seconds": 132
+  },
+  "11730": {
+    "label": "2026 Kuala Lumpur Qualifying (11730)",
+    "result": "542 traces",
+    "seconds": 102
+  },
+  "11731": {
+    "label": "2026 Kuala Lumpur Race (11731)",
+    "result": "4165 traces",
+    "seconds": 155
+  },
+  "11383": {
+    "label": "2026 Marina Bay Sprint (11383)",
+    "result": "2259 traces",
+    "seconds": 82
+  },
+  "11384": {
+    "label": "2026 Marina Bay Qualifying (11384)",
+    "result": "1237 traces",
+    "seconds": 98
+  },
+  "11388": {
+    "label": "2026 Marina Bay Race (11388)",
+    "result": "11500 traces",
+    "seconds": 141
+  },
+  "11392": {
+    "label": "2026 Austin Qualifying (11392)",
+    "result": "764 traces",
+    "seconds": 106
+  },
+  "11396": {
+    "label": "2026 Austin Race (11396)",
+    "result": "9058 traces",
+    "seconds": 134
+  },
+  "11400": {
+    "label": "2026 Mexico City Qualifying (11400)",
+    "result": "776 traces",
+    "seconds": 104
+  },
+  "11404": {
+    "label": "2026 Mexico City Race (11404)",
+    "result": "8671 traces",
+    "seconds": 143
+  },
+  "11408": {
+    "label": "2026 S\u00e3o Paulo Qualifying (11408)",
+    "result": "511 traces",
+    "seconds": 92
+  },
+  "11412": {
+    "label": "2026 S\u00e3o Paulo Race (11412)",
+    "result": "4038 traces",
+    "seconds": 126
+  },
+  "11416": {
+    "label": "2026 Las Vegas Qualifying (11416)",
+    "result": "757 traces",
+    "seconds": 94
+  },
+  "11420": {
+    "label": "2026 Las Vegas Race (11420)",
+    "result": "5670 traces",
+    "seconds": 120
+  },
+  "11424": {
+    "label": "2026 Lusail Qualifying (11424)",
+    "result": "671 traces",
+    "seconds": 98
+  },
+  "11428": {
+    "label": "2026 Lusail Race (11428)",
+    "result": "7287 traces",
+    "seconds": 125
+  },
+  "11432": {
+    "label": "2026 Yas Marina Qualifying (11432)",
+    "result": "518 traces",
+    "seconds": 100
+  },
+  "11436": {
+    "label": "2026 Yas Marina Race (11436)",
+    "result": "6225 traces",
+    "seconds": 122
+  }
+}

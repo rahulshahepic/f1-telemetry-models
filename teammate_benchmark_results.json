@@ -1,0 +1,830 @@
+{
+  "method": {
+    "chance": 0.5,
+    "pair_rule": "both drivers present for same team in same session in both eras",
+    "models": {
+      "flat_all": "135 flattened trace values, all channels",
+      "flat_inputs_only": "54 values, throttle+brake channels only",
+      "v2_descriptors": "17 physical corner descriptors (build_corner_features_v2)"
+    },
+    "model_class": "HistGradientBoosting(max_iter=200, lr=0.1, max_leaf_nodes=31, min_samples_leaf=20, l2=0.1)",
+    "train_cap_segments": 60000,
+    "segments_loaded": 722544
+  },
+  "evaluations": {
+    "A_cross_era": {
+      "pairs": {
+        "ALB/SAI": {
+          "train_teams": [
+            "Williams"
+          ],
+          "test_teams": [
+            "Williams"
+          ],
+          "train_sessions": 49,
+          "test_sessions": 48,
+          "train_segments": 17423,
+          "test_segments": 15220,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.5842,
+              "lap_acc": 0.5863,
+              "test_laps": 1941,
+              "per_driver_laps": {
+                "ALB": {
+                  "laps": 941,
+                  "lap_acc": 0.963
+                },
+                "SAI": {
+                  "laps": 1000,
+                  "lap_acc": 0.232
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.6534,
+              "lap_acc": 0.7924,
+              "test_laps": 1941,
+              "per_driver_laps": {
+                "ALB": {
+                  "laps": 941,
+                  "lap_acc": 0.915
+                },
+                "SAI": {
+                  "laps": 1000,
+                  "lap_acc": 0.677
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5191,
+              "lap_acc": 0.4951,
+              "test_laps": 1941,
+              "per_driver_laps": {
+                "ALB": {
+                  "laps": 941,
+                  "lap_acc": 0.96
+                },
+                "SAI": {
+                  "laps": 1000,
+                  "lap_acc": 0.058
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 1941,
+          "small_sample_flag": false
+        },
+        "ALO/STR": {
+          "train_teams": [
+            "Aston Martin"
+          ],
+          "test_teams": [
+            "Aston Martin"
+          ],
+          "train_sessions": 143,
+          "test_sessions": 43,
+          "train_segments": 51132,
+          "test_segments": 10294,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.6247,
+              "lap_acc": 0.5805,
+              "test_laps": 1285,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 726,
+                  "lap_acc": 1.0
+                },
+                "STR": {
+                  "laps": 559,
+                  "lap_acc": 0.036
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.5791,
+              "lap_acc": 0.5735,
+              "test_laps": 1285,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 726,
+                  "lap_acc": 0.967
+                },
+                "STR": {
+                  "laps": 559,
+                  "lap_acc": 0.063
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5692,
+              "lap_acc": 0.5665,
+              "test_laps": 1285,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 726,
+                  "lap_acc": 0.988
+                },
+                "STR": {
+                  "laps": 559,
+                  "lap_acc": 0.02
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 1285,
+          "small_sample_flag": false
+        },
+        "ANT/RUS": {
+          "train_teams": [
+            "Mercedes"
+          ],
+          "test_teams": [
+            "Mercedes"
+          ],
+          "train_sessions": 48,
+          "test_sessions": 49,
+          "train_segments": 17955,
+          "test_segments": 19724,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.6658,
+              "lap_acc": 0.8113,
+              "test_laps": 2629,
+              "per_driver_laps": {
+                "ANT": {
+                  "laps": 1345,
+                  "lap_acc": 0.93
+                },
+                "RUS": {
+                  "laps": 1284,
+                  "lap_acc": 0.687
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.6566,
+              "lap_acc": 0.8342,
+              "test_laps": 2629,
+              "per_driver_laps": {
+                "ANT": {
+                  "laps": 1345,
+                  "lap_acc": 0.88
+                },
+                "RUS": {
+                  "laps": 1284,
+                  "lap_acc": 0.787
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5179,
+              "lap_acc": 0.5584,
+              "test_laps": 2629,
+              "per_driver_laps": {
+                "ANT": {
+                  "laps": 1345,
+                  "lap_acc": 0.727
+                },
+                "RUS": {
+                  "laps": 1284,
+                  "lap_acc": 0.382
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2629,
+          "small_sample_flag": false
+        },
+        "BEA/OCO": {
+          "train_teams": [
+            "Haas F1 Team"
+          ],
+          "test_teams": [
+            "Haas F1 Team"
+          ],
+          "train_sessions": 51,
+          "test_sessions": 39,
+          "train_segments": 18792,
+          "test_segments": 13293,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.6661,
+              "lap_acc": 0.6749,
+              "test_laps": 1695,
+              "per_driver_laps": {
+                "BEA": {
+                  "laps": 811,
+                  "lap_acc": 0.941
+                },
+                "OCO": {
+                  "laps": 884,
+                  "lap_acc": 0.431
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.6755,
+              "lap_acc": 0.8248,
+              "test_laps": 1695,
+              "per_driver_laps": {
+                "BEA": {
+                  "laps": 811,
+                  "lap_acc": 0.776
+                },
+                "OCO": {
+                  "laps": 884,
+                  "lap_acc": 0.87
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5499,
+              "lap_acc": 0.5186,
+              "test_laps": 1695,
+              "per_driver_laps": {
+                "BEA": {
+                  "laps": 811,
+                  "lap_acc": 0.935
+                },
+                "OCO": {
+                  "laps": 884,
+                  "lap_acc": 0.137
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 1695,
+          "small_sample_flag": false
+        },
+        "BOR/HUL": {
+          "train_teams": [
+            "Kick Sauber"
+          ],
+          "test_teams": [
+            "Audi"
+          ],
+          "train_sessions": 46,
+          "test_sessions": 46,
+          "train_segments": 15156,
+          "test_segments": 15493,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.6618,
+              "lap_acc": 0.7642,
+              "test_laps": 2040,
+              "per_driver_laps": {
+                "BOR": {
+                  "laps": 1018,
+                  "lap_acc": 0.979
+                },
+                "HUL": {
+                  "laps": 1022,
+                  "lap_acc": 0.55
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.5892,
+              "lap_acc": 0.6936,
+              "test_laps": 2040,
+              "per_driver_laps": {
+                "BOR": {
+                  "laps": 1018,
+                  "lap_acc": 0.728
+                },
+                "HUL": {
+                  "laps": 1022,
+                  "lap_acc": 0.659
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5306,
+              "lap_acc": 0.5368,
+              "test_laps": 2040,
+              "per_driver_laps": {
+                "BOR": {
+                  "laps": 1018,
+                  "lap_acc": 0.958
+                },
+                "HUL": {
+                  "laps": 1022,
+                  "lap_acc": 0.117
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2040,
+          "small_sample_flag": false
+        },
+        "COL/GAS": {
+          "train_teams": [
+            "Alpine"
+          ],
+          "test_teams": [
+            "Alpine"
+          ],
+          "train_sessions": 37,
+          "test_sessions": 49,
+          "train_segments": 13562,
+          "test_segments": 18077,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.7321,
+              "lap_acc": 0.8893,
+              "test_laps": 2339,
+              "per_driver_laps": {
+                "COL": {
+                  "laps": 1129,
+                  "lap_acc": 0.898
+                },
+                "GAS": {
+                  "laps": 1210,
+                  "lap_acc": 0.881
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.7063,
+              "lap_acc": 0.87,
+              "test_laps": 2339,
+              "per_driver_laps": {
+                "COL": {
+                  "laps": 1129,
+                  "lap_acc": 0.876
+                },
+                "GAS": {
+                  "laps": 1210,
+                  "lap_acc": 0.864
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5009,
+              "lap_acc": 0.4968,
+              "test_laps": 2339,
+              "per_driver_laps": {
+                "COL": {
+                  "laps": 1129,
+                  "lap_acc": 0.961
+                },
+                "GAS": {
+                  "laps": 1210,
+                  "lap_acc": 0.064
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2339,
+          "small_sample_flag": false
+        },
+        "HAM/LEC": {
+          "train_teams": [
+            "Ferrari"
+          ],
+          "test_teams": [
+            "Ferrari"
+          ],
+          "train_sessions": 49,
+          "test_sessions": 50,
+          "train_segments": 19152,
+          "test_segments": 19539,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.7351,
+              "lap_acc": 0.7791,
+              "test_laps": 2616,
+              "per_driver_laps": {
+                "HAM": {
+                  "laps": 1283,
+                  "lap_acc": 0.55
+                },
+                "LEC": {
+                  "laps": 1333,
+                  "lap_acc": 0.999
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.7044,
+              "lap_acc": 0.7248,
+              "test_laps": 2616,
+              "per_driver_laps": {
+                "HAM": {
+                  "laps": 1283,
+                  "lap_acc": 0.44
+                },
+                "LEC": {
+                  "laps": 1333,
+                  "lap_acc": 0.999
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5197,
+              "lap_acc": 0.5103,
+              "test_laps": 2616,
+              "per_driver_laps": {
+                "HAM": {
+                  "laps": 1283,
+                  "lap_acc": 0.055
+                },
+                "LEC": {
+                  "laps": 1333,
+                  "lap_acc": 0.949
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2616,
+          "small_sample_flag": false
+        },
+        "LAW/VER": {
+          "train_teams": [
+            "Red Bull Racing"
+          ],
+          "test_teams": [
+            "Red Bull Racing"
+          ],
+          "train_sessions": 5,
+          "test_sessions": 5,
+          "train_segments": 1169,
+          "test_segments": 1923,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.5413,
+              "lap_acc": 0.6069,
+              "test_laps": 262,
+              "per_driver_laps": {
+                "LAW": {
+                  "laps": 128,
+                  "lap_acc": 0.266
+                },
+                "VER": {
+                  "laps": 134,
+                  "lap_acc": 0.933
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.5647,
+              "lap_acc": 0.6527,
+              "test_laps": 262,
+              "per_driver_laps": {
+                "LAW": {
+                  "laps": 128,
+                  "lap_acc": 0.508
+                },
+                "VER": {
+                  "laps": 134,
+                  "lap_acc": 0.791
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5143,
+              "lap_acc": 0.5305,
+              "test_laps": 262,
+              "per_driver_laps": {
+                "LAW": {
+                  "laps": 128,
+                  "lap_acc": 0.086
+                },
+                "VER": {
+                  "laps": 134,
+                  "lap_acc": 0.955
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 262,
+          "small_sample_flag": false
+        },
+        "NOR/PIA": {
+          "train_teams": [
+            "McLaren"
+          ],
+          "test_teams": [
+            "McLaren"
+          ],
+          "train_sessions": 148,
+          "test_sessions": 49,
+          "train_segments": 55378,
+          "test_segments": 17952,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.5841,
+              "lap_acc": 0.6743,
+              "test_laps": 2441,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1207,
+                  "lap_acc": 0.825
+                },
+                "PIA": {
+                  "laps": 1234,
+                  "lap_acc": 0.527
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.6208,
+              "lap_acc": 0.7452,
+              "test_laps": 2441,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1207,
+                  "lap_acc": 0.964
+                },
+                "PIA": {
+                  "laps": 1234,
+                  "lap_acc": 0.532
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5286,
+              "lap_acc": 0.5248,
+              "test_laps": 2441,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1207,
+                  "lap_acc": 0.824
+                },
+                "PIA": {
+                  "laps": 1234,
+                  "lap_acc": 0.233
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2441,
+          "small_sample_flag": false
+        }
+      },
+      "means": {
+        "flat_all": {
+          "mean_segment_acc": 0.6439,
+          "mean_lap_acc": 0.7074,
+          "lap_weighted_acc": 0.733
+        },
+        "flat_inputs_only": {
+          "mean_segment_acc": 0.6389,
+          "mean_lap_acc": 0.7457,
+          "lap_weighted_acc": 0.7654
+        },
+        "v2_descriptors": {
+          "mean_segment_acc": 0.5278,
+          "mean_lap_acc": 0.5264,
+          "lap_weighted_acc": 0.5246
+        }
+      },
+      "n_pairs": 9,
+      "total_test_laps": 17248
+    },
+    "B_within_era": {
+      "pairs": {
+        "ALO/STR": {
+          "train_teams": [
+            "Aston Martin"
+          ],
+          "test_teams": [
+            "Aston Martin"
+          ],
+          "train_sessions": 96,
+          "test_sessions": 47,
+          "train_segments": 34798,
+          "test_segments": 16334,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.7653,
+              "lap_acc": 0.913,
+              "test_laps": 2207,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 1069,
+                  "lap_acc": 0.964
+                },
+                "STR": {
+                  "laps": 1138,
+                  "lap_acc": 0.865
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.7238,
+              "lap_acc": 0.8718,
+              "test_laps": 2207,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 1069,
+                  "lap_acc": 0.758
+                },
+                "STR": {
+                  "laps": 1138,
+                  "lap_acc": 0.979
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.6392,
+              "lap_acc": 0.7698,
+              "test_laps": 2207,
+              "per_driver_laps": {
+                "ALO": {
+                  "laps": 1069,
+                  "lap_acc": 0.765
+                },
+                "STR": {
+                  "laps": 1138,
+                  "lap_acc": 0.774
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2207,
+          "small_sample_flag": false
+        },
+        "DOO/GAS": {
+          "train_teams": [
+            "Alpine"
+          ],
+          "test_teams": [
+            "Alpine"
+          ],
+          "train_sessions": 2,
+          "test_sessions": 11,
+          "train_segments": 666,
+          "test_segments": 2646,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.8258,
+              "lap_acc": 0.9924,
+              "test_laps": 395,
+              "per_driver_laps": {
+                "DOO": {
+                  "laps": 193,
+                  "lap_acc": 0.995
+                },
+                "GAS": {
+                  "laps": 202,
+                  "lap_acc": 0.99
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.5711,
+              "lap_acc": 0.6101,
+              "test_laps": 395,
+              "per_driver_laps": {
+                "DOO": {
+                  "laps": 193,
+                  "lap_acc": 0.658
+                },
+                "GAS": {
+                  "laps": 202,
+                  "lap_acc": 0.564
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5465,
+              "lap_acc": 0.638,
+              "test_laps": 395,
+              "per_driver_laps": {
+                "DOO": {
+                  "laps": 193,
+                  "lap_acc": 0.658
+                },
+                "GAS": {
+                  "laps": 202,
+                  "lap_acc": 0.619
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 395,
+          "small_sample_flag": false
+        },
+        "NOR/PIA": {
+          "train_teams": [
+            "McLaren"
+          ],
+          "test_teams": [
+            "McLaren"
+          ],
+          "train_sessions": 98,
+          "test_sessions": 50,
+          "train_segments": 36717,
+          "test_segments": 18661,
+          "models": {
+            "flat_all": {
+              "segment_acc": 0.7003,
+              "lap_acc": 0.8298,
+              "test_laps": 2655,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1340,
+                  "lap_acc": 0.909
+                },
+                "PIA": {
+                  "laps": 1315,
+                  "lap_acc": 0.749
+                }
+              },
+              "small_sample_flag": false
+            },
+            "flat_inputs_only": {
+              "segment_acc": 0.5568,
+              "lap_acc": 0.6339,
+              "test_laps": 2655,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1340,
+                  "lap_acc": 0.771
+                },
+                "PIA": {
+                  "laps": 1315,
+                  "lap_acc": 0.494
+                }
+              },
+              "small_sample_flag": false
+            },
+            "v2_descriptors": {
+              "segment_acc": 0.5351,
+              "lap_acc": 0.5823,
+              "test_laps": 2655,
+              "per_driver_laps": {
+                "NOR": {
+                  "laps": 1340,
+                  "lap_acc": 0.704
+                },
+                "PIA": {
+                  "laps": 1315,
+                  "lap_acc": 0.458
+                }
+              },
+              "small_sample_flag": false
+            }
+          },
+          "test_laps": 2655,
+          "small_sample_flag": false
+        }
+      },
+      "means": {
+        "flat_all": {
+          "mean_segment_acc": 0.7638,
+          "mean_lap_acc": 0.9117,
+          "lap_weighted_acc": 0.8769
+        },
+        "flat_inputs_only": {
+          "mean_segment_acc": 0.6172,
+          "mean_lap_acc": 0.7053,
+          "lap_weighted_acc": 0.732
+        },
+        "v2_descriptors": {
+          "mean_segment_acc": 0.5736,
+          "mean_lap_acc": 0.6634,
+          "lap_weighted_acc": 0.6652
+        }
+      },
+      "n_pairs": 3,
+      "total_test_laps": 5257
+    }
+  }
+}

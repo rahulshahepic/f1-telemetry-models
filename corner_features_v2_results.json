@@ -1,0 +1,39 @@
+{
+  "segments_total": 724233,
+  "train_subsample": 120000,
+  "test_segments": 174297,
+  "test_laps": 22922,
+  "drivers": 22,
+  "chance": 0.045,
+  "test_2026_segment_acc": 0.055,
+  "test_2026_lap_acc": 0.063,
+  "feature_importance": {
+    "rpm_at_min": 0.1112,
+    "min_speed": 0.0883,
+    "window_distance_m": 0.0843,
+    "entry_speed": 0.0818,
+    "exit_speed": 0.0799,
+    "drop_ratio": 0.0771,
+    "speed_drop": 0.0746,
+    "brake_distance_m": 0.0736,
+    "max_decel": 0.0627,
+    "max_accel": 0.0589,
+    "throttle_pickup": 0.042,
+    "time_to_min": 0.0377,
+    "coast_gap": 0.0348,
+    "gear_entry": 0.0342,
+    "brake_duration": 0.033,
+    "gear_min": 0.021,
+    "min_speed_band": 0.0049
+  },
+  "compare": {
+    "flat_trace_RF_2026": {
+      "segment": 0.147,
+      "lap": 0.213
+    },
+    "transformer_2026": {
+      "segment": 0.085,
+      "lap": 0.1
+    }
+  }
+}
